@@ -1,0 +1,140 @@
+{
+  "version": "conceptual_pi_v1",
+  "source": "https://doi.org/10.1051/epjn/2020009",
+  "parameters": {
+    "n": 79,
+    "height_cm": 400.0,
+    "m_sq_cm2": 64.0,
+    "alpha": 0.0452,
+    "a": 0.725,
+    "lambda_i_s": 2.92e-05,
+    "beta": 0.0033333333333333335,
+    "epsilon": 0.015625
+  },
+  "control": {
+    "kp": 0.03,
+    "ki_per_h": 0.0005,
+    "sample_h": 0.5,
+    "ramp_h": 0.5,
+    "active_from_h": 14.0,
+    "r0": 0.006,
+    "bounds": [
+      0.0,
+      0.016
+    ],
+    "reference": "AO of the initial equilibrium at power1.5/absorption r0, not zero",
+    "anti_windup": "conditional integration; skip error pushing saturation further",
+    "tuning": "fixed before runs; no gain search"
+  },
+  "disturbance": {
+    "time_h": [
+      0.0,
+      2.0,
+      3.0,
+      6.0,
+      7.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0
+    ],
+    "power": [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.05,
+      1.05,
+      1.5
+    ],
+    "rod": [
+      0.006,
+      0.006,
+      0.009,
+      0.009,
+      0.006,
+      0.006,
+      0.006,
+      0.006,
+      0.006
+    ]
+  },
+  "instantaneous_dAO_dabsorption": -27.093348135886345,
+  "identical_precontrol_state_max_difference": 0.0,
+  "results": {
+    "open": {
+      "after_control": {
+        "rms_AO_excursion_pp": 5.222690110548141,
+        "max_abs_AO_excursion_pp": 9.838333249898742,
+        "peak_to_peak_AO_pp": 17.24721937421031
+      },
+      "late_24_72h": {
+        "rms_AO_excursion_pp": 4.4733506750402645,
+        "max_abs_AO_excursion_pp": 7.408886124311566,
+        "peak_to_peak_AO_pp": 13.847064106433693
+      },
+      "late_48_72h": {
+        "rms_AO_excursion_pp": 3.912517268362353,
+        "max_abs_AO_excursion_pp": 6.376303184087802,
+        "peak_to_peak_AO_pp": 11.883041598428587
+      },
+      "reference_AO_percent": -10.098263527895345,
+      "saturation_fraction": 0.0,
+      "cumulative_absorption_action": 0.0,
+      "absorption_min": 0.006,
+      "absorption_max": 0.006,
+      "integral_abs_absorption_deviation_h": 0.0
+    },
+    "pi": {
+      "after_control": {
+        "rms_AO_excursion_pp": 1.4546794288492892,
+        "max_abs_AO_excursion_pp": 8.416044982239294,
+        "peak_to_peak_AO_pp": 9.231643082397747
+      },
+      "late_24_72h": {
+        "rms_AO_excursion_pp": 0.36008292937655856,
+        "max_abs_AO_excursion_pp": 0.8155981001584545,
+        "peak_to_peak_AO_pp": 1.3013230973728667
+      },
+      "late_48_72h": {
+        "rms_AO_excursion_pp": 0.08245617758512197,
+        "max_abs_AO_excursion_pp": 0.1197072079852396,
+        "peak_to_peak_AO_pp": 0.1676456136935442
+      },
+      "reference_AO_percent": -10.098263527895345,
+      "saturation_fraction": 0.0,
+      "cumulative_absorption_action": 0.015032677808104078,
+      "absorption_min": 0.0058719596214517125,
+      "absorption_max": 0.008545853607127387,
+      "integral_abs_absorption_deviation_h": 0.012814116267542282
+    }
+  },
+  "solver_statistics": {
+    "open": {
+      "flux_calls": 3313,
+      "newton_iterations": 9939,
+      "dense_fallbacks": 0,
+      "max_residual": 7.674527680023857e-12,
+      "max_relative_residual": 3.0245841808816657e-12,
+      "max_normalization_error": 1.5543122344752192e-15,
+      "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+      "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+      "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+    },
+    "pi": {
+      "flux_calls": 3313,
+      "newton_iterations": 9939,
+      "dense_fallbacks": 0,
+      "max_residual": 7.674527680023857e-12,
+      "max_relative_residual": 3.0245841808816657e-12,
+      "max_normalization_error": 1.3322676295501878e-15,
+      "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+      "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+      "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+    }
+  },
+  "runtime_s": 4.604074600007152,
+  "scope": "Effective one-group conceptual suppression check; not plant-calibrated controller, rod worth, speed or safety assessment"
+}

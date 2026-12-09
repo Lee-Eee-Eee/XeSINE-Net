@@ -1,0 +1,1516 @@
+{
+  "protocol_sha256": "b3bbdcb8ae64d24369f49f854af4925f7baa0686ec6f9beed368ef055fcdc73c",
+  "conditions": {
+    "p0_a0": {
+      "power": 1.2,
+      "pulse_amplitude": 0.001,
+      "instantaneous_dAO_dabsorption": -29.0849860176523,
+      "results": {
+        "open": {
+          "reference_AO_percent": -10.261073189506973,
+          "after_10h": {
+            "rms_excursion_pp": 0.8326206537059769,
+            "max_abs_excursion_pp": 2.322263872674911,
+            "peak_to_peak_pp": 3.860745171649645
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.5982301708922659,
+            "max_abs_excursion_pp": 1.5384812989747338,
+            "peak_to_peak_pp": 2.5640711744091176
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.23877359524137973,
+            "max_abs_excursion_pp": 0.45401295933621827,
+            "peak_to_peak_pp": 0.7559507068260098
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              17.5,
+              50.0,
+              82.0,
+              114.0
+            ],
+            "peak_excursions_pp": [
+              2.322263872674911,
+              1.0255898754343837,
+              0.45401295933621827,
+              0.20106447155009977
+            ],
+            "intervals_h": [
+              32.5,
+              32.0,
+              32.0
+            ],
+            "count": 4,
+            "mean_interval_h": 32.166666666666664,
+            "fitted_log_envelope_rate_per_h": -0.02536491551508777,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.5,
+              65.5,
+              98.0
+            ],
+            "peak_excursions_pp": [
+              1.5384812989747338,
+              0.6814244130153385,
+              0.30193774748979163
+            ],
+            "intervals_h": [
+              32.0,
+              32.5
+            ],
+            "count": 3,
+            "mean_interval_h": 32.25,
+            "fitted_log_envelope_rate_per_h": -0.02524490735492204,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.08155686669614814,
+          "min_flux": 0.07614950519913193
+        },
+        "pi": {
+          "reference_AO_percent": -10.261073189506973,
+          "after_10h": {
+            "rms_excursion_pp": 0.25303798987542814,
+            "max_abs_excursion_pp": 0.906779805704902,
+            "peak_to_peak_pp": 1.1257695774974277
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.08305145232043136,
+            "max_abs_excursion_pp": 0.3687444016556088,
+            "peak_to_peak_pp": 0.5570632735524744
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.03166824212182207,
+            "max_abs_excursion_pp": 0.0380803128760418,
+            "peak_to_peak_pp": 0.010973267384531415
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5
+            ],
+            "peak_excursions_pp": [
+              0.906779805704902
+            ],
+            "intervals_h": [],
+            "count": 1,
+            "mean_interval_h": null,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              36.0,
+              74.0
+            ],
+            "peak_excursions_pp": [
+              0.18831887189686564,
+              0.0380803128760418
+            ],
+            "intervals_h": [
+              38.0
+            ],
+            "count": 2,
+            "mean_interval_h": 38.0,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005933755594032761,
+          "absorption_max": 0.0062919679712068475,
+          "cumulative_absorption_action": 0.0011613169842052858,
+          "integral_abs_absorption_deviation_h": 0.005303215005959508,
+          "min_state": 0.08155686669614814,
+          "min_flux": 0.07614950519913193
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 4.518607710224387e-14,
+          "max_relative_residual": 2.3846747420754406e-14,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 4.518607710224387e-14,
+          "max_relative_residual": 2.3846747420754406e-14,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.13882859200591527
+    },
+    "p0_a1": {
+      "power": 1.2,
+      "pulse_amplitude": 0.003,
+      "instantaneous_dAO_dabsorption": -29.0849860176523,
+      "results": {
+        "open": {
+          "reference_AO_percent": -10.261073189506973,
+          "after_10h": {
+            "rms_excursion_pp": 2.3993545315403257,
+            "max_abs_excursion_pp": 6.7158635080123545,
+            "peak_to_peak_pp": 11.128719164892196
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 1.718512096481923,
+            "max_abs_excursion_pp": 4.4128556568798425,
+            "peak_to_peak_pp": 7.3649299546886375
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.6857623700342177,
+            "max_abs_excursion_pp": 1.3049151252540123,
+            "peak_to_peak_pp": 2.171503500559534
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              17.5,
+              50.0,
+              82.0,
+              114.0
+            ],
+            "peak_excursions_pp": [
+              6.7158635080123545,
+              2.9520742978087946,
+              1.3049151252540123,
+              0.57757204382482
+            ],
+            "intervals_h": [
+              32.5,
+              32.0,
+              32.0
+            ],
+            "count": 4,
+            "mean_interval_h": 32.166666666666664,
+            "fitted_log_envelope_rate_per_h": -0.025432333728358597,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.5,
+              65.5,
+              97.5
+            ],
+            "peak_excursions_pp": [
+              4.4128556568798425,
+              1.9553165985070688,
+              0.8665883753055215
+            ],
+            "intervals_h": [
+              32.0,
+              32.0
+            ],
+            "count": 3,
+            "mean_interval_h": 32.0,
+            "fitted_log_envelope_rate_per_h": -0.025433018828814852,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.07721195701246514,
+          "min_flux": 0.0623117118001713
+        },
+        "pi": {
+          "reference_AO_percent": -10.261073189506973,
+          "after_10h": {
+            "rms_excursion_pp": 0.7245767148894025,
+            "max_abs_excursion_pp": 2.6003215310482193,
+            "peak_to_peak_pp": 3.1978549629334276
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.23736438708227797,
+            "max_abs_excursion_pp": 1.0491873114862562,
+            "peak_to_peak_pp": 1.5895843069406044
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.09066595975543888,
+            "max_abs_excursion_pp": 0.1090932208574591,
+            "peak_to_peak_pp": 0.03148916616503156
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5
+            ],
+            "peak_excursions_pp": [
+              2.6003215310482193
+            ],
+            "intervals_h": [],
+            "count": 1,
+            "mean_interval_h": null,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              36.0,
+              74.0
+            ],
+            "peak_excursions_pp": [
+              0.540396995454348,
+              0.1090932208574591
+            ],
+            "intervals_h": [
+              38.0
+            ],
+            "count": 2,
+            "mean_interval_h": 38.0,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005819246136854725,
+          "absorption_max": 0.006837468100274584,
+          "cumulative_absorption_action": 0.0033045062130778085,
+          "integral_abs_absorption_deviation_h": 0.015182671507543094,
+          "min_state": 0.07721195701246514,
+          "min_flux": 0.0623117118001713
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 3.248512570053208e-13,
+          "max_relative_residual": 1.6079515558413252e-13,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 3.248512570053208e-13,
+          "max_relative_residual": 1.6079515558413252e-13,
+          "max_normalization_error": 1.5543122344752192e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.13812203450194033
+    },
+    "p0_a2": {
+      "power": 1.2,
+      "pulse_amplitude": 0.006,
+      "instantaneous_dAO_dabsorption": -29.0849860176523,
+      "results": {
+        "open": {
+          "reference_AO_percent": -10.261073189506973,
+          "after_10h": {
+            "rms_excursion_pp": 4.423001805715313,
+            "max_abs_excursion_pp": 12.433986040406857,
+            "peak_to_peak_pp": 20.495785955212497
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 3.1488156664106093,
+            "max_abs_excursion_pp": 8.061799914805638,
+            "peak_to_peak_pp": 13.479218152347826
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 1.2547761599657221,
+            "max_abs_excursion_pp": 2.3890080430938014,
+            "peak_to_peak_pp": 3.9722682088712853
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              17.5,
+              50.0,
+              82.0,
+              114.0
+            ],
+            "peak_excursions_pp": [
+              12.433986040406857,
+              5.417418237542189,
+              2.3890080430938014,
+              1.0565454346045
+            ],
+            "intervals_h": [
+              32.5,
+              32.0,
+              32.0
+            ],
+            "count": 4,
+            "mean_interval_h": 32.166666666666664,
+            "fitted_log_envelope_rate_per_h": -0.025552221828786734,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.5,
+              65.5,
+              98.0
+            ],
+            "peak_excursions_pp": [
+              8.061799914805638,
+              3.5693953710972073,
+              1.5832601657774836
+            ],
+            "intervals_h": [
+              32.0,
+              32.5
+            ],
+            "count": 3,
+            "mean_interval_h": 32.25,
+            "fitted_log_envelope_rate_per_h": -0.025234316222237933,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.07183380830173365,
+          "min_flux": 0.046055004708178214
+        },
+        "pi": {
+          "reference_AO_percent": -10.261073189506973,
+          "after_10h": {
+            "rms_excursion_pp": 1.3341957334249346,
+            "max_abs_excursion_pp": 4.789345069044918,
+            "peak_to_peak_pp": 5.812452846636837
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.43644982390864245,
+            "max_abs_excursion_pp": 1.9199128129236547,
+            "peak_to_peak_pp": 2.9181886768058662
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.16697192727959698,
+            "max_abs_excursion_pp": 0.20107560389695106,
+            "peak_to_peak_pp": 0.0581692708517198
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5
+            ],
+            "peak_excursions_pp": [
+              4.789345069044918
+            ],
+            "intervals_h": [],
+            "count": 1,
+            "mean_interval_h": null,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              36.0,
+              74.0
+            ],
+            "peak_excursions_pp": [
+              0.9982758638822115,
+              0.20107560389695106
+            ],
+            "intervals_h": [
+              38.0
+            ],
+            "count": 2,
+            "mean_interval_h": 38.0,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005690509897278445,
+          "absorption_max": 0.007543147781960311,
+          "cumulative_absorption_action": 0.005968757589177005,
+          "integral_abs_absorption_deviation_h": 0.027957873497019548,
+          "min_state": 0.07183380830173365,
+          "min_flux": 0.046055004708178214
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 6.150635556423367e-13,
+          "max_relative_residual": 2.876847773026122e-13,
+          "max_normalization_error": 1.5543122344752192e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 6.150635556423367e-13,
+          "max_relative_residual": 2.876847773026122e-13,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.13860761319387085
+    },
+    "p1_a0": {
+      "power": 1.5,
+      "pulse_amplitude": 0.001,
+      "instantaneous_dAO_dabsorption": -27.093348135886345,
+      "results": {
+        "open": {
+          "reference_AO_percent": -10.098263527895345,
+          "after_10h": {
+            "rms_excursion_pp": 1.6015647882411845,
+            "max_abs_excursion_pp": 3.2142764615308907,
+            "peak_to_peak_pp": 6.005764622969907
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 1.4620443538147396,
+            "max_abs_excursion_pp": 2.7914881614390166,
+            "peak_to_peak_pp": 5.254720129366509
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 1.1529189723881175,
+            "max_abs_excursion_pp": 1.89023489404013,
+            "peak_to_peak_pp": 3.539280931451308
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              18.0,
+              48.5,
+              79.0,
+              109.5
+            ],
+            "peak_excursions_pp": [
+              3.2142764615308907,
+              2.4632319679274928,
+              1.89023489404013,
+              1.450569642631308
+            ],
+            "intervals_h": [
+              30.5,
+              30.5,
+              30.5
+            ],
+            "count": 4,
+            "mean_interval_h": 30.5,
+            "fitted_log_envelope_rate_per_h": -0.008694134516648985,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.5,
+              63.5,
+              94.0
+            ],
+            "peak_excursions_pp": [
+              2.7914881614390166,
+              2.144084691161019,
+              1.6490460374111782
+            ],
+            "intervals_h": [
+              30.0,
+              30.5
+            ],
+            "count": 3,
+            "mean_interval_h": 30.25,
+            "fitted_log_envelope_rate_per_h": -0.008700201498230878,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.10302264126822223,
+          "min_flux": 0.09580841400215873
+        },
+        "pi": {
+          "reference_AO_percent": -10.098263527895345,
+          "after_10h": {
+            "rms_excursion_pp": 0.3240792120558983,
+            "max_abs_excursion_pp": 1.1668861730040545,
+            "peak_to_peak_pp": 1.6980580506501335
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.1064854976782193,
+            "max_abs_excursion_pp": 0.41862168820810675,
+            "peak_to_peak_pp": 0.706370795198684
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.03623164846488333,
+            "max_abs_excursion_pp": 0.04912923640961325,
+            "peak_to_peak_pp": 0.018152555185114994
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5,
+              52.5
+            ],
+            "peak_excursions_pp": [
+              1.1668861730040545,
+              0.003608431402521428
+            ],
+            "intervals_h": [
+              36.0
+            ],
+            "count": 2,
+            "mean_interval_h": 36.0,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              34.5,
+              70.0
+            ],
+            "peak_excursions_pp": [
+              0.28774910699057715,
+              0.049972837805967174
+            ],
+            "intervals_h": [
+              35.5
+            ],
+            "count": 2,
+            "mean_interval_h": 35.5,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005839320507012062,
+          "absorption_max": 0.006374033415279005,
+          "cumulative_absorption_action": 0.001637419437587784,
+          "integral_abs_absorption_deviation_h": 0.006581528075895677,
+          "min_state": 0.10302264126822223,
+          "min_flux": 0.09580841400215873
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 9.818812429784884e-13,
+          "max_relative_residual": 4.142556154039122e-13,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 9.818812429784884e-13,
+          "max_relative_residual": 4.142556154039122e-13,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.07283328812862569
+    },
+    "p1_a1": {
+      "power": 1.5,
+      "pulse_amplitude": 0.003,
+      "instantaneous_dAO_dabsorption": -27.093348135886345,
+      "results": {
+        "open": {
+          "reference_AO_percent": -10.098263527895345,
+          "after_10h": {
+            "rms_excursion_pp": 4.55235215855176,
+            "max_abs_excursion_pp": 9.267133704060601,
+            "peak_to_peak_pp": 17.15118197433997
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 4.134321191476994,
+            "max_abs_excursion_pp": 7.884048270279369,
+            "peak_to_peak_pp": 14.894915370418973
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 3.2430592590075613,
+            "max_abs_excursion_pp": 5.341927698263102,
+            "peak_to_peak_pp": 9.954753728110159
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              18.0,
+              48.5,
+              79.0,
+              109.5
+            ],
+            "peak_excursions_pp": [
+              9.267133704060601,
+              7.010867100139604,
+              5.341927698263102,
+              4.082719878750523
+            ],
+            "intervals_h": [
+              30.5,
+              30.5,
+              30.5
+            ],
+            "count": 4,
+            "mean_interval_h": 30.5,
+            "fitted_log_envelope_rate_per_h": -0.008954121277944583,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.0,
+              63.5,
+              94.0
+            ],
+            "peak_excursions_pp": [
+              7.884048270279369,
+              6.0197332862006725,
+              4.612826029847057
+            ],
+            "intervals_h": [
+              30.5,
+              30.5
+            ],
+            "count": 3,
+            "mean_interval_h": 30.5,
+            "fitted_log_envelope_rate_per_h": -0.008786898704712606,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.09717662466824974,
+          "min_flux": 0.07740515700054047
+        },
+        "pi": {
+          "reference_AO_percent": -10.098263527895345,
+          "after_10h": {
+            "rms_excursion_pp": 0.9235573504038256,
+            "max_abs_excursion_pp": 3.32985501487154,
+            "peak_to_peak_pp": 4.793632356866222
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.3031948953933843,
+            "max_abs_excursion_pp": 1.1837748319371246,
+            "peak_to_peak_pp": 2.005802888725933
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.10327696037231841,
+            "max_abs_excursion_pp": 0.1401291786607209,
+            "peak_to_peak_pp": 0.051819502788647
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5,
+              52.5
+            ],
+            "peak_excursions_pp": [
+              3.32985501487154,
+              0.0108034927745429
+            ],
+            "intervals_h": [
+              36.0
+            ],
+            "count": 2,
+            "mean_interval_h": 36.0,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              34.5,
+              70.0
+            ],
+            "peak_excursions_pp": [
+              0.8220280567888081,
+              0.1426147874244027
+            ],
+            "intervals_h": [
+              35.5
+            ],
+            "count": 2,
+            "mean_interval_h": 35.5,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005557207354046609,
+          "absorption_max": 0.007067758505489347,
+          "cumulative_absorption_action": 0.004618962057407376,
+          "integral_abs_absorption_deviation_h": 0.018751005358053133,
+          "min_state": 0.09717662466824974,
+          "min_flux": 0.07740515700054047
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 7.674527680023857e-12,
+          "max_relative_residual": 3.0245841808816657e-12,
+          "max_normalization_error": 1.1102230246251565e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 7.674527680023857e-12,
+          "max_relative_residual": 3.0245841808816657e-12,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.07333607655312996
+    },
+    "p1_a2": {
+      "power": 1.5,
+      "pulse_amplitude": 0.006,
+      "instantaneous_dAO_dabsorption": -27.093348135886345,
+      "results": {
+        "open": {
+          "reference_AO_percent": -10.098263527895345,
+          "after_10h": {
+            "rms_excursion_pp": 8.114575386418931,
+            "max_abs_excursion_pp": 16.944571597003634,
+            "peak_to_peak_pp": 30.905519319120923
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 7.287027072733017,
+            "max_abs_excursion_pp": 13.96094772211729,
+            "peak_to_peak_pp": 26.400029969337314
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 5.631274782201171,
+            "max_abs_excursion_pp": 9.327873186538799,
+            "peak_to_peak_pp": 17.281883315887363
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              18.0,
+              49.0,
+              79.5,
+              109.5
+            ],
+            "peak_excursions_pp": [
+              16.944571597003634,
+              12.439082247220021,
+              9.327873186538799,
+              7.067514906532024
+            ],
+            "intervals_h": [
+              31.0,
+              30.5,
+              30.0
+            ],
+            "count": 4,
+            "mean_interval_h": 30.5,
+            "fitted_log_envelope_rate_per_h": -0.009545946644383145,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.0,
+              64.0,
+              94.5
+            ],
+            "peak_excursions_pp": [
+              13.96094772211729,
+              10.478789983133186,
+              7.954010129348564
+            ],
+            "intervals_h": [
+              31.0,
+              30.5
+            ],
+            "count": 3,
+            "mean_interval_h": 30.75,
+            "fitted_log_envelope_rate_per_h": -0.00914806197161229,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.09003494033127019,
+          "min_flux": 0.0561783727423563
+        },
+        "pi": {
+          "reference_AO_percent": -10.098263527895345,
+          "after_10h": {
+            "rms_excursion_pp": 1.6867145757426725,
+            "max_abs_excursion_pp": 6.0826131784434505,
+            "peak_to_peak_pp": 8.629823714644619
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.5539534047862414,
+            "max_abs_excursion_pp": 2.147011321763201,
+            "peak_to_peak_pp": 3.654263953209816
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.18878358620725866,
+            "max_abs_excursion_pp": 0.2563919675086637,
+            "peak_to_peak_pp": 0.09495070420662555
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5,
+              52.5
+            ],
+            "peak_excursions_pp": [
+              6.0826131784434505,
+              0.021116042577852545
+            ],
+            "intervals_h": [
+              36.0
+            ],
+            "count": 2,
+            "mean_interval_h": 36.0,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              34.5,
+              70.0
+            ],
+            "peak_excursions_pp": [
+              1.507252631446615,
+              0.2610985270510152
+            ],
+            "intervals_h": [
+              35.5
+            ],
+            "count": 2,
+            "mean_interval_h": 35.5,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005229468812799147,
+          "absorption_max": 0.00795158917223645,
+          "cumulative_absorption_action": 0.008256257290625416,
+          "integral_abs_absorption_deviation_h": 0.03427147776679145,
+          "min_state": 0.09003494033127019,
+          "min_flux": 0.0561783727423563
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 1.390132453593651e-11,
+          "max_relative_residual": 5.188770393104156e-12,
+          "max_normalization_error": 1.5543122344752192e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 1.390132453593651e-11,
+          "max_relative_residual": 5.188770393104156e-12,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.07601912264866609
+    },
+    "p2_a0": {
+      "power": 1.8,
+      "pulse_amplitude": 0.001,
+      "instantaneous_dAO_dabsorption": -25.351513208728136,
+      "results": {
+        "open": {
+          "reference_AO_percent": -9.9331603579783,
+          "after_10h": {
+            "rms_excursion_pp": 3.7171091546102,
+            "max_abs_excursion_pp": 6.530470909523005,
+            "peak_to_peak_pp": 12.845980360749786
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 3.810125445731168,
+            "max_abs_excursion_pp": 6.530470909523005,
+            "peak_to_peak_pp": 12.845980360749786
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 4.293986524460807,
+            "max_abs_excursion_pp": 6.530470909523005,
+            "peak_to_peak_pp": 12.845980360749786
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              18.5,
+              47.5,
+              77.0,
+              106.5
+            ],
+            "peak_excursions_pp": [
+              4.176023029263201,
+              4.795168360605537,
+              5.513699763202762,
+              6.3155094512267835
+            ],
+            "intervals_h": [
+              29.0,
+              29.5,
+              29.5
+            ],
+            "count": 4,
+            "mean_interval_h": 29.333333333333332,
+            "fitted_log_envelope_rate_per_h": 0.00470370698223902,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.0,
+              62.5,
+              91.5
+            ],
+            "peak_excursions_pp": [
+              4.417274036182774,
+              5.060295255126247,
+              5.802476855233422
+            ],
+            "intervals_h": [
+              29.5,
+              29.0
+            ],
+            "count": 3,
+            "mean_interval_h": 29.25,
+            "fitted_log_envelope_rate_per_h": 0.004662439786876772,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.12264548535867363,
+          "min_flux": 0.11325377754266742
+        },
+        "pi": {
+          "reference_AO_percent": -9.9331603579783,
+          "after_10h": {
+            "rms_excursion_pp": 0.395421771145567,
+            "max_abs_excursion_pp": 1.4322530721151443,
+            "peak_to_peak_pp": 2.265098972725363
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.13284130872383407,
+            "max_abs_excursion_pp": 0.42990752290733014,
+            "peak_to_peak_pp": 0.8315173650020463
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.03922421413895888,
+            "max_abs_excursion_pp": 0.055384006285019716,
+            "peak_to_peak_pp": 0.02112593886527958
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5,
+              50.0
+            ],
+            "peak_excursions_pp": [
+              1.4322530721151443,
+              0.032450846353558604
+            ],
+            "intervals_h": [
+              33.5
+            ],
+            "count": 2,
+            "mean_interval_h": 33.5,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.5,
+              66.5,
+              96.5
+            ],
+            "peak_excursions_pp": [
+              0.4016098420947162,
+              0.06498487388740398,
+              0.0397640556297138
+            ],
+            "intervals_h": [
+              33.0,
+              30.0
+            ],
+            "count": 3,
+            "mean_interval_h": 31.5,
+            "fitted_log_envelope_rate_per_h": -0.03701378404633155,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005748064115065409,
+          "absorption_max": 0.006457812274872771,
+          "cumulative_absorption_action": 0.0020014601416685415,
+          "integral_abs_absorption_deviation_h": 0.007877727059542802,
+          "min_state": 0.12468904910301319,
+          "min_flux": 0.11563498236445378
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 1.6761037002765988e-11,
+          "max_relative_residual": 5.871293520358666e-12,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16563,
+          "dense_fallbacks": 0,
+          "max_residual": 1.1826095658307167e-11,
+          "max_relative_residual": 4.1584642591802165e-12,
+          "max_normalization_error": 1.5543122344752192e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.03486533727456883
+    },
+    "p2_a1": {
+      "power": 1.8,
+      "pulse_amplitude": 0.003,
+      "instantaneous_dAO_dabsorption": -25.351513208728136,
+      "results": {
+        "open": {
+          "reference_AO_percent": -9.9331603579783,
+          "after_10h": {
+            "rms_excursion_pp": 9.851689142609253,
+            "max_abs_excursion_pp": 16.15695131683762,
+            "peak_to_peak_pp": 31.77778496155637
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 10.01896169399724,
+            "max_abs_excursion_pp": 16.15695131683762,
+            "peak_to_peak_pp": 31.77778496155637
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 10.999341663795272,
+            "max_abs_excursion_pp": 16.15695131683762,
+            "peak_to_peak_pp": 31.77778496155637
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              18.5,
+              48.0,
+              77.5,
+              106.5
+            ],
+            "peak_excursions_pp": [
+              11.990449097477946,
+              13.34185169777744,
+              14.74311310639947,
+              16.15695131683762
+            ],
+            "intervals_h": [
+              29.5,
+              29.5,
+              29.0
+            ],
+            "count": 4,
+            "mean_interval_h": 29.333333333333332,
+            "fitted_log_envelope_rate_per_h": 0.0033891133127495732,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.0,
+              62.5,
+              91.5
+            ],
+            "peak_excursions_pp": [
+              12.195958341905948,
+              13.481422980752116,
+              14.78742566503537
+            ],
+            "intervals_h": [
+              29.5,
+              29.0
+            ],
+            "count": 3,
+            "mean_interval_h": 29.25,
+            "fitted_log_envelope_rate_per_h": 0.003293845439350912,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.11308049479951644,
+          "min_flux": 0.09209287482702509
+        },
+        "pi": {
+          "reference_AO_percent": -9.9331603579783,
+          "after_10h": {
+            "rms_excursion_pp": 1.1221959354015048,
+            "max_abs_excursion_pp": 4.069182123347194,
+            "peak_to_peak_pp": 6.362530666627986
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.3771649135648666,
+            "max_abs_excursion_pp": 1.20779211563231,
+            "peak_to_peak_pp": 2.351095878128098
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.11138096390520334,
+            "max_abs_excursion_pp": 0.1571977242583955,
+            "peak_to_peak_pp": 0.059884900981213574
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5,
+              50.0
+            ],
+            "peak_excursions_pp": [
+              4.069182123347194,
+              0.0929647588934851
+            ],
+            "intervals_h": [
+              33.5
+            ],
+            "count": 2,
+            "mean_interval_h": 33.5,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.0,
+              66.5,
+              96.5
+            ],
+            "peak_excursions_pp": [
+              1.1433037624957885,
+              0.1848560183841927,
+              0.11298396039196856
+            ],
+            "intervals_h": [
+              33.5,
+              30.0
+            ],
+            "count": 3,
+            "mean_interval_h": 31.75,
+            "fitted_log_envelope_rate_per_h": -0.036795226333392765,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.005306262065657561,
+          "absorption_max": 0.007301296800768195,
+          "cumulative_absorption_action": 0.005602924696343054,
+          "integral_abs_absorption_deviation_h": 0.022357868797161066,
+          "min_state": 0.11714624064783923,
+          "min_flux": 0.09242200027184434
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 17895,
+          "dense_fallbacks": 0,
+          "max_residual": 3.592393049700604e-11,
+          "max_relative_residual": 1.229545609116054e-11,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16726,
+          "dense_fallbacks": 0,
+          "max_residual": 3.560440831051892e-11,
+          "max_relative_residual": 1.2131249038228507e-11,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.037645109851137684
+    },
+    "p2_a2": {
+      "power": 1.8,
+      "pulse_amplitude": 0.006,
+      "instantaneous_dAO_dabsorption": -25.351513208728136,
+      "results": {
+        "open": {
+          "reference_AO_percent": -9.9331603579783,
+          "after_10h": {
+            "rms_excursion_pp": 15.582679711609213,
+            "max_abs_excursion_pp": 23.660455378872218,
+            "peak_to_peak_pp": 45.56701863804929
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 15.583095193226823,
+            "max_abs_excursion_pp": 23.660455378872218,
+            "peak_to_peak_pp": 45.56701863804929
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 16.2740450382792,
+            "max_abs_excursion_pp": 23.660455378872218,
+            "peak_to_peak_pp": 45.56701863804929
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              18.5,
+              48.0,
+              78.0,
+              107.5
+            ],
+            "peak_excursions_pp": [
+              21.57388409178829,
+              22.37268988556995,
+              23.059337308743196,
+              23.660455378872218
+            ],
+            "intervals_h": [
+              29.5,
+              30.0,
+              29.5
+            ],
+            "count": 4,
+            "mean_interval_h": 29.666666666666668,
+            "fitted_log_envelope_rate_per_h": 0.0010342948154491985,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.0,
+              62.5,
+              92.0
+            ],
+            "peak_excursions_pp": [
+              20.655227160937123,
+              21.361634457512928,
+              21.90656325917707
+            ],
+            "intervals_h": [
+              29.5,
+              29.5
+            ],
+            "count": 3,
+            "mean_interval_h": 29.5,
+            "fitted_log_envelope_rate_per_h": 0.0009969129740442536,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.006,
+          "absorption_max": 0.006,
+          "cumulative_absorption_action": 0.0,
+          "integral_abs_absorption_deviation_h": 0.0,
+          "min_state": 0.10554880078316324,
+          "min_flux": 0.0660187768359466
+        },
+        "pi": {
+          "reference_AO_percent": -9.9331603579783,
+          "after_10h": {
+            "rms_excursion_pp": 2.0349489329579895,
+            "max_abs_excursion_pp": 7.378327797035091,
+            "peak_to_peak_pp": 11.36509900339269
+          },
+          "late_24_120h": {
+            "rms_excursion_pp": 0.6856432707983122,
+            "max_abs_excursion_pp": 2.174909159837442,
+            "peak_to_peak_pp": 4.258761634112399
+          },
+          "late_72_120h": {
+            "rms_excursion_pp": 0.2022680301423234,
+            "max_abs_excursion_pp": 0.2854929086951674,
+            "peak_to_peak_pp": 0.10871644926834512
+          },
+          "positive_peaks": {
+            "peak_times_h": [
+              16.5,
+              50.0
+            ],
+            "peak_excursions_pp": [
+              7.378327797035091,
+              0.17106440488267594
+            ],
+            "intervals_h": [
+              33.5
+            ],
+            "count": 2,
+            "mean_interval_h": 33.5,
+            "fitted_log_envelope_rate_per_h": null,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "negative_peaks": {
+            "peak_times_h": [
+              33.0,
+              66.5,
+              96.5
+            ],
+            "peak_excursions_pp": [
+              2.083852474274957,
+              0.3365029150553353,
+              0.20530985632173926
+            ],
+            "intervals_h": [
+              33.5,
+              30.0
+            ],
+            "count": 3,
+            "mean_interval_h": 31.75,
+            "fitted_log_envelope_rate_per_h": -0.03684262372280191,
+            "log_fit_scope": "Only positive excursions of the stated sign; at least 3 peaks for log fit. Nonlinear finite-run diagnostic, not a linear eigenvalue."
+          },
+          "saturation_fraction": 0.0,
+          "absorption_min": 0.004794001710076826,
+          "absorption_max": 0.008361030116474136,
+          "cumulative_absorption_action": 0.009932731480953482,
+          "integral_abs_absorption_deviation_h": 0.04056799978027365,
+          "min_state": 0.10803770774056377,
+          "min_flux": 0.0660187768359466
+        }
+      },
+      "solver_statistics": {
+        "open": {
+          "flux_calls": 5521,
+          "newton_iterations": 18437,
+          "dense_fallbacks": 0,
+          "max_residual": 3.5782932172878645e-11,
+          "max_relative_residual": 1.2222883271909662e-11,
+          "max_normalization_error": 1.3322676295501878e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        },
+        "pi": {
+          "flux_calls": 5521,
+          "newton_iterations": 16841,
+          "dense_fallbacks": 0,
+          "max_residual": 3.5106806350881925e-11,
+          "max_relative_residual": 1.2042245026245883e-11,
+          "max_normalization_error": 1.5543122344752192e-15,
+          "residual_definition": "max|Cphi-k(1-beta phi)phi| at converged flux",
+          "relative_residual_definition": "absolute residual / max(1,max|Cphi|,max|RHS|)",
+          "normalization_error_definition": "abs(integral(phi dz)/H-prescribed power)"
+        }
+      },
+      "identical_precontrol_state_max_difference": 0.0,
+      "pi_to_open_late_rms_ratio": 0.04399917104378124
+    }
+  },
+  "local_linear_modes": [
+    {
+      "power": 1.2,
+      "relative_reference_power": 0.7999999999999999,
+      "absorption": 0,
+      "growth_rate_per_h": -0.02051141087256797,
+      "angular_frequency_per_h": 0.19808064917851778,
+      "period_h": 31.720338827832403,
+      "amplitude_e_folding_h": 48.753350328397126,
+      "trend": "decay",
+      "fd_halving_eigenvalue_difference": 1.6532713870170895e-10,
+      "scope": "Symmetric zero-absorption equilibrium; distinct from nonzero-absorption pulse experiment reference."
+    },
+    {
+      "power": 1.5,
+      "relative_reference_power": 1.0,
+      "absorption": 0,
+      "growth_rate_per_h": -0.0030510123977717032,
+      "angular_frequency_per_h": 0.20801511649304286,
+      "period_h": 30.20542647625193,
+      "amplitude_e_folding_h": 327.7600578517304,
+      "trend": "decay",
+      "fd_halving_eigenvalue_difference": 2.8760543992265293e-10,
+      "scope": "Symmetric zero-absorption equilibrium; distinct from nonzero-absorption pulse experiment reference."
+    },
+    {
+      "power": 1.8,
+      "relative_reference_power": 1.2,
+      "absorption": 0,
+      "growth_rate_per_h": 0.010961015217222939,
+      "angular_frequency_per_h": 0.21553855917345452,
+      "period_h": 29.15109635730281,
+      "amplitude_e_folding_h": 91.23242511594269,
+      "trend": "growth",
+      "fd_halving_eigenvalue_difference": 7.394541014435175e-11,
+      "scope": "Symmetric zero-absorption equilibrium; distinct from nonzero-absorption pulse experiment reference."
+    }
+  ],
+  "step_checks": [
+    {
+      "condition": "p0_a0",
+      "mode": "open",
+      "max_AO_difference_pp": 1.1015476031328575e-08,
+      "max_state_relative_L2": 5.182433440063774e-11,
+      "passed": true
+    },
+    {
+      "condition": "p0_a0",
+      "mode": "pi",
+      "max_AO_difference_pp": 5.293696037078632e-09,
+      "max_state_relative_L2": 2.6732684182457612e-11,
+      "passed": true
+    },
+    {
+      "condition": "p2_a2",
+      "mode": "open",
+      "max_AO_difference_pp": 8.327444317446364e-07,
+      "max_state_relative_L2": 3.5270981134948505e-09,
+      "passed": true
+    },
+    {
+      "condition": "p2_a2",
+      "mode": "pi",
+      "max_AO_difference_pp": 7.219719821982551e-08,
+      "max_state_relative_L2": 3.534699832253112e-10,
+      "passed": true
+    }
+  ],
+  "step_checks_passed": true,
+  "identical_precontrol_max_difference": 0.0,
+  "frozen_inventory_max_postpulse_excursion_pp": 0.0,
+  "scope": "Effective model sensitivity range, not real plant rated-power envelope; deterministic noiseless control measurements",
+  "runtime_s": 91.52138079999713,
+  "protected_hashes_unchanged": true
+}

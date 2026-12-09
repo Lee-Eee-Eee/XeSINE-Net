@@ -1,0 +1,526 @@
+{
+  "seed": 14207,
+  "folds": {
+    "L0": {
+      "gru": {
+        "fit_ids": [
+          "F000_L1",
+          "F000_L2",
+          "F001_L1",
+          "F001_L2",
+          "F002_L1",
+          "F002_L2",
+          "F003_L1",
+          "F003_L2",
+          "F004_L1",
+          "F004_L2",
+          "F005_L1",
+          "F005_L2",
+          "F006_L1",
+          "F006_L2",
+          "F007_L1",
+          "F007_L2",
+          "F016_L1",
+          "F016_L2",
+          "F017_L1",
+          "F017_L2",
+          "F018_L1",
+          "F018_L2",
+          "F019_L1",
+          "F019_L2",
+          "F020_L1",
+          "F020_L2",
+          "F021_L1",
+          "F021_L2",
+          "F024_L1",
+          "F024_L2",
+          "F025_L1",
+          "F025_L2",
+          "F038_L1",
+          "F038_L2",
+          "F039_L1",
+          "F039_L2",
+          "F040_L1",
+          "F040_L2",
+          "F041_L1",
+          "F041_L2",
+          "F044_L1",
+          "F044_L2",
+          "F045_L1",
+          "F045_L2",
+          "F046_L1",
+          "F046_L2",
+          "F047_L1",
+          "F047_L2",
+          "F050_L1",
+          "F050_L2",
+          "F051_L1",
+          "F051_L2",
+          "F056_L1",
+          "F056_L2",
+          "F057_L1",
+          "F057_L2",
+          "F058_L1",
+          "F058_L2",
+          "F059_L1",
+          "F059_L2",
+          "F060_L1",
+          "F060_L2",
+          "F061_L1",
+          "F061_L2"
+        ],
+        "fit_groups": [
+          "G00",
+          "G01",
+          "G02",
+          "G03",
+          "G08",
+          "G09",
+          "G10",
+          "G12",
+          "G19",
+          "G20",
+          "G22",
+          "G23",
+          "G25",
+          "G28",
+          "G29",
+          "G30"
+        ],
+        "selection_ids": [
+          "F012_L1",
+          "F012_L2",
+          "F013_L1",
+          "F013_L2",
+          "F036_L1",
+          "F036_L2",
+          "F037_L1",
+          "F037_L2",
+          "F048_L1",
+          "F048_L2",
+          "F049_L1",
+          "F049_L2",
+          "F062_L1",
+          "F062_L2",
+          "F063_L1",
+          "F063_L2"
+        ],
+        "selection_groups": [
+          "G06",
+          "G18",
+          "G24",
+          "G31"
+        ],
+        "best_epoch": 140,
+        "completed_epochs": 150,
+        "selection_standardized_coordinate_mse": 0.048089681193232536,
+        "selection_curve": [
+          {
+            "epoch": 1,
+            "validation_mse": 1.254165244102478
+          },
+          {
+            "epoch": 5,
+            "validation_mse": 0.5745056390762329
+          },
+          {
+            "epoch": 10,
+            "validation_mse": 0.3656297862529755
+          },
+          {
+            "epoch": 15,
+            "validation_mse": 0.229227876663208
+          },
+          {
+            "epoch": 20,
+            "validation_mse": 0.19993709325790404
+          },
+          {
+            "epoch": 25,
+            "validation_mse": 0.16978238821029662
+          },
+          {
+            "epoch": 30,
+            "validation_mse": 0.14552778452634813
+          },
+          {
+            "epoch": 35,
+            "validation_mse": 0.1296898528933525
+          },
+          {
+            "epoch": 40,
+            "validation_mse": 0.11448470503091812
+          },
+          {
+            "epoch": 45,
+            "validation_mse": 0.10560330003499985
+          },
+          {
+            "epoch": 50,
+            "validation_mse": 0.09994901567697526
+          },
+          {
+            "epoch": 55,
+            "validation_mse": 0.09685465842485427
+          },
+          {
+            "epoch": 60,
+            "validation_mse": 0.08461414873600007
+          },
+          {
+            "epoch": 65,
+            "validation_mse": 0.07939965203404427
+          },
+          {
+            "epoch": 70,
+            "validation_mse": 0.07916034832596779
+          },
+          {
+            "epoch": 75,
+            "validation_mse": 0.07782797589898109
+          },
+          {
+            "epoch": 80,
+            "validation_mse": 0.0758273497223854
+          },
+          {
+            "epoch": 85,
+            "validation_mse": 0.07061015591025352
+          },
+          {
+            "epoch": 90,
+            "validation_mse": 0.06796776205301285
+          },
+          {
+            "epoch": 95,
+            "validation_mse": 0.06822211071848869
+          },
+          {
+            "epoch": 100,
+            "validation_mse": 0.0665115162730217
+          },
+          {
+            "epoch": 105,
+            "validation_mse": 0.06262517049908638
+          },
+          {
+            "epoch": 110,
+            "validation_mse": 0.05740162581205368
+          },
+          {
+            "epoch": 115,
+            "validation_mse": 0.05497502982616424
+          },
+          {
+            "epoch": 120,
+            "validation_mse": 0.05603417232632637
+          },
+          {
+            "epoch": 125,
+            "validation_mse": 0.050606926903128624
+          },
+          {
+            "epoch": 130,
+            "validation_mse": 0.05236630961298942
+          },
+          {
+            "epoch": 135,
+            "validation_mse": 0.0484321765601635
+          },
+          {
+            "epoch": 140,
+            "validation_mse": 0.048089681193232536
+          },
+          {
+            "epoch": 145,
+            "validation_mse": 0.04907876439392567
+          },
+          {
+            "epoch": 150,
+            "validation_mse": 0.048907652124762536
+          }
+        ],
+        "parameter_count": 7080,
+        "weight_sha256": "458197a98d9a3519cbd10e03e3ed2f8b17f0c85fe52663e7f8fcf4b6cc6eb9d8",
+        "seconds": 8.273605299997143
+      },
+      "ridge": {
+        "alpha": 0.0001,
+        "validation_expected_mse": 0.029159058344935672
+      }
+    },
+    "L1": {
+      "gru": {
+        "fit_ids": [
+          "F000_L0",
+          "F000_L2",
+          "F001_L0",
+          "F001_L2",
+          "F002_L0",
+          "F002_L2",
+          "F003_L0",
+          "F003_L2",
+          "F004_L0",
+          "F004_L2",
+          "F005_L0",
+          "F005_L2",
+          "F006_L0",
+          "F006_L2",
+          "F007_L0",
+          "F007_L2",
+          "F016_L0",
+          "F016_L2",
+          "F017_L0",
+          "F017_L2",
+          "F018_L0",
+          "F018_L2",
+          "F019_L0",
+          "F019_L2",
+          "F020_L0",
+          "F020_L2",
+          "F021_L0",
+          "F021_L2",
+          "F024_L0",
+          "F024_L2",
+          "F025_L0",
+          "F025_L2",
+          "F038_L0",
+          "F038_L2",
+          "F039_L0",
+          "F039_L2",
+          "F040_L0",
+          "F040_L2",
+          "F041_L0",
+          "F041_L2",
+          "F044_L0",
+          "F044_L2",
+          "F045_L0",
+          "F045_L2",
+          "F046_L0",
+          "F046_L2",
+          "F047_L0",
+          "F047_L2",
+          "F050_L0",
+          "F050_L2",
+          "F051_L0",
+          "F051_L2",
+          "F056_L0",
+          "F056_L2",
+          "F057_L0",
+          "F057_L2",
+          "F058_L0",
+          "F058_L2",
+          "F059_L0",
+          "F059_L2",
+          "F060_L0",
+          "F060_L2",
+          "F061_L0",
+          "F061_L2"
+        ],
+        "fit_groups": [
+          "G00",
+          "G01",
+          "G02",
+          "G03",
+          "G08",
+          "G09",
+          "G10",
+          "G12",
+          "G19",
+          "G20",
+          "G22",
+          "G23",
+          "G25",
+          "G28",
+          "G29",
+          "G30"
+        ],
+        "selection_ids": [
+          "F012_L0",
+          "F012_L2",
+          "F013_L0",
+          "F013_L2",
+          "F036_L0",
+          "F036_L2",
+          "F037_L0",
+          "F037_L2",
+          "F048_L0",
+          "F048_L2",
+          "F049_L0",
+          "F049_L2",
+          "F062_L0",
+          "F062_L2",
+          "F063_L0",
+          "F063_L2"
+        ],
+        "selection_groups": [
+          "G06",
+          "G18",
+          "G24",
+          "G31"
+        ],
+        "best_epoch": 150,
+        "completed_epochs": 150,
+        "selection_standardized_coordinate_mse": 0.05804060474038124,
+        "selection_curve": [
+          {
+            "epoch": 1,
+            "validation_mse": 1.1373498678207397
+          },
+          {
+            "epoch": 5,
+            "validation_mse": 0.42461791038513186
+          },
+          {
+            "epoch": 10,
+            "validation_mse": 0.28349140882492063
+          },
+          {
+            "epoch": 15,
+            "validation_mse": 0.23333305418491362
+          },
+          {
+            "epoch": 20,
+            "validation_mse": 0.21209355890750886
+          },
+          {
+            "epoch": 25,
+            "validation_mse": 0.17814479172229766
+          },
+          {
+            "epoch": 30,
+            "validation_mse": 0.16351119577884674
+          },
+          {
+            "epoch": 35,
+            "validation_mse": 0.1535628467798233
+          },
+          {
+            "epoch": 40,
+            "validation_mse": 0.1457264930009842
+          },
+          {
+            "epoch": 45,
+            "validation_mse": 0.13606096059083939
+          },
+          {
+            "epoch": 50,
+            "validation_mse": 0.13169098198413848
+          },
+          {
+            "epoch": 55,
+            "validation_mse": 0.12672680020332336
+          },
+          {
+            "epoch": 60,
+            "validation_mse": 0.12026196122169494
+          },
+          {
+            "epoch": 65,
+            "validation_mse": 0.1178878590464592
+          },
+          {
+            "epoch": 70,
+            "validation_mse": 0.10484144240617752
+          },
+          {
+            "epoch": 75,
+            "validation_mse": 0.11175905615091324
+          },
+          {
+            "epoch": 80,
+            "validation_mse": 0.1026844099164009
+          },
+          {
+            "epoch": 85,
+            "validation_mse": 0.10231644213199616
+          },
+          {
+            "epoch": 90,
+            "validation_mse": 0.08723804950714112
+          },
+          {
+            "epoch": 95,
+            "validation_mse": 0.08247526884078979
+          },
+          {
+            "epoch": 100,
+            "validation_mse": 0.07915059551596641
+          },
+          {
+            "epoch": 105,
+            "validation_mse": 0.07699710056185723
+          },
+          {
+            "epoch": 110,
+            "validation_mse": 0.07299710884690284
+          },
+          {
+            "epoch": 115,
+            "validation_mse": 0.06692575663328171
+          },
+          {
+            "epoch": 120,
+            "validation_mse": 0.0660725086927414
+          },
+          {
+            "epoch": 125,
+            "validation_mse": 0.060746385157108305
+          },
+          {
+            "epoch": 130,
+            "validation_mse": 0.06476877853274346
+          },
+          {
+            "epoch": 135,
+            "validation_mse": 0.06050127148628235
+          },
+          {
+            "epoch": 140,
+            "validation_mse": 0.06093234941363335
+          },
+          {
+            "epoch": 145,
+            "validation_mse": 0.060732665657997134
+          },
+          {
+            "epoch": 150,
+            "validation_mse": 0.05804060474038124
+          }
+        ],
+        "parameter_count": 7080,
+        "weight_sha256": "36c09056862c026a0a61104980251ebb23da10b5085cdd5b61b9bb2c7f5f1011",
+        "seconds": 8.503970100078732
+      },
+      "ridge": {
+        "alpha": 1e-05,
+        "validation_expected_mse": 0.04807828009775879
+      }
+    }
+  },
+  "input_key": "regional_thermal_flux_n_cm2_s",
+  "transform": "absolute assembly/band group-2 flux / observed load fraction / layout-specific full-power equilibrium band flux",
+  "physical_and_cfc": "Unchanged propagation and correction weights from release 147",
+  "source_sha256": {
+    "research/ao_turning_pilot/expected_ridge139.py": "9e5e921a85f8354d905946564f57f69acacdcb95251b4dae1757a59217900c13",
+    "research/ao_turning_pilot/fit_flux150.py": "f3d1fe049daa42337baf8834ed0713699d7062ea709b5eaabca0bbc378400c28",
+    "research/ao_turning_pilot/flux_data150.npz": "8d297601fe1260bfc73c4eeba0fe523e83708794e8f4fde2cc48fe5d09dc8e6e",
+    "research/ao_turning_pilot/network_scalers141.npz": "6b5c6a2dd7341488238c3f652bb10de2d05f613e3f61afcc47626d66bac202c9",
+    "research/ao_turning_pilot/observer142.py": "624005e70c34dfc4235ee86cd24f3d3ab520f0d17987e04f11bbd07e6d2ddb8d",
+    "research/ao_turning_pilot/scan_timing139.py": "bfe56c20646cf23c29fded7f9dd87245f1fa0861b5e26e14fbd7b754b77b173f",
+    "research/ao_turning_pilot/train_observer142.py": "1830daf14b329989c2359523474e2de794ae8999510d4894709c29606e8ae03f",
+    "research/fixed_observation/input/observations.npz": "d1b9190af71dcd2b05a74e5540e43e22cfcb2959a7f6e978bb0d54e46f414df4",
+    "research/fixed_observation/results/time_sampling/L0_fit.json": "c41dde7e24da009c1111829ef81206a94274740c8581a10ba84a3aeeb1daff5b",
+    "research/fixed_observation/results/time_sampling/L1_fit.json": "663cf8936afb3534133bbe4096329e2850f5541d01830c5ced6bb9acaed1cbce",
+    "research/sequence_encoder_pilot/input/L0/artifacts.npz": "9a39d3f628df6b229a7c98df68f8aafa93689ffca4194b44115456e99f4700f9",
+    "research/sequence_encoder_pilot/input/L0/training_data.npz": "04afbc180521076b42641266801093cf2f175e686f3eccd37f2a02b6186fa0bf",
+    "research/sequence_encoder_pilot/input/L1/artifacts.npz": "58dc9347de76a541fdc69e11f2a50c3bf766d7dff8a278a28dbbaacda6418f4a",
+    "research/sequence_encoder_pilot/input/L1/training_data.npz": "37011655252001fc904f832b182504d4845508d53e1f8a9845e2498a8439e094"
+  },
+  "model_sha256": {
+    "flux_gru150_L0.pt": "458197a98d9a3519cbd10e03e3ed2f8b17f0c85fe52663e7f8fcf4b6cc6eb9d8",
+    "flux_gru150_L1.pt": "36c09056862c026a0a61104980251ebb23da10b5085cdd5b61b9bb2c7f5f1011",
+    "flux_spatial150.npz": "8c6e6a1b3fd65811b285d563114b519888443af2e17196b006cdd234edfa5d49",
+    "flux_ridge150.npz": "c3a1600f688649c974ccd41e5a5fd74dc5e329b6a0c0c7e848fad113bd20df4c"
+  }
+}

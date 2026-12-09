@@ -1,0 +1,2431 @@
+{
+  "phase": "forecasts_frozen",
+  "protocol_sha256": "f87017d94828a3d75fe3f94cc8e20c1332cc6111761eca63f707dfae95ffdec5",
+  "methods": [
+    "integrated",
+    "space_time",
+    "equal_capacity_mlp"
+  ],
+  "observations_sha256": "46c2ea8fed3053587dda1f02f2889419435ae756ad8086028e7e2bcb84de4744",
+  "prediction_sha256": "6152066de40526f7327db3e9896bd9fd6b349785d270a3d3d1a036403cc172b4",
+  "cases": {
+    "X20501_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20501_L0/integrated.npz": "ccfa5e02a8e0ecb54de74cd94d3e5720bcf141cbffc77dc851dcce38d35217ad",
+        "X20501_L0/equal_capacity_mlp.npz": "43200e8eea7fce66b9ca25bada6e63f4722e7cce204aca08838f4fe785c40988",
+        "X20501_L0/space_time.npz": "55c026366a597f5ef977653cdbd1b2f1029453d0c2cc540ed42df2832efd041e"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20501_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20501_L1/integrated.npz": "20c947f5872877ba8e7fcc7edb73c27851a5b91f8f9c0bce039b3468700c2e2d",
+        "X20501_L1/equal_capacity_mlp.npz": "429870db295bd14d4fb0332025e777fcdbdfb9e703faff59e3ab056b312ea694",
+        "X20501_L1/space_time.npz": "a9654cb37a76b13cb3399f314fec65b86f870a4eac00c2077d6949fafa34092f"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20502_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20502_L0/integrated.npz": "609b477bb43cf33bb5dd8c659a9d6f172bd1d1f011fe5deda5fd1885dcdff2aa",
+        "X20502_L0/equal_capacity_mlp.npz": "7b778ea3ca8737488798c66b75ab2e0f1efc36378c029640effecd09a7e604c6",
+        "X20502_L0/space_time.npz": "cd77041a4b53b928310bf27414e7a5b9621003718027d3167ccaa7d4c509cae0"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20502_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20502_L1/integrated.npz": "0c652d366a0f10a8a7c818df9abac11b602030661e081f279281d7e112be79eb",
+        "X20502_L1/equal_capacity_mlp.npz": "d553a4dba4baffe49f461f9b0de6963e8dbbf5356e30e18f6cd0ae30d1cee633",
+        "X20502_L1/space_time.npz": "4b5b07f39dc2a2324375b622177fec47093c501fe5161306dfb03e25e352610f"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20503_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20503_L0/integrated.npz": "65084341ae10a85f92743e663250e8bf883a1cea4c3de70de1cc2afd734422fd",
+        "X20503_L0/equal_capacity_mlp.npz": "e95202ab48d556bbfbe2bce454d41788478520140905e22a928ef44303258c9a",
+        "X20503_L0/space_time.npz": "ed8447beaab77428610cb7310222bec3acb14b149bfb6e07cc9968605d737859"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20503_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20503_L1/integrated.npz": "c661f1cd16809281cad7095c34136b47547cc77ba689afdc1421d300a78961b9",
+        "X20503_L1/equal_capacity_mlp.npz": "7e7e2a481e0afdbb3fcf79b508ba20cddc49091c0299a37e20da99a5e146da7f",
+        "X20503_L1/space_time.npz": "dcab19468ad6b0d85abe703b438ca7966d8787de66aaaa9d5895236eb9f69d88"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20504_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20504_L0/integrated.npz": "3cee34d9f9a551fe9a78ed44c498cf93f1d15f4c574bf04ec14de46ccec8ec2e",
+        "X20504_L0/equal_capacity_mlp.npz": "82aad941f1eebab27f500abc8c547e18524dfb14cd5066915ae8bdab729a8305",
+        "X20504_L0/space_time.npz": "2ca220fda03e7b5bfb69a436d08e1675494a30dff3f8c74da1f12fe8458cc19e"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20504_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20504_L1/integrated.npz": "03fd4cbb5c34b2a76d363a26f2108fa7e85b25a0fa45e467d91c4da4d4f5b97a",
+        "X20504_L1/equal_capacity_mlp.npz": "acab42d2d47aa3026d6e771fc9de603041eb1fe138c0612b9adf49a5781ac0de",
+        "X20504_L1/space_time.npz": "544f91043db8f04b062edf8d50273a7f195cd6359b93e32a5e2b4b926df8bf56"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20505_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20505_L0/integrated.npz": "9ced48a38591e09cbab36c6f054343326cb6e18c2712bba6828564bd0521eca7",
+        "X20505_L0/equal_capacity_mlp.npz": "ef592d894d91a25f87503e74881067d0f650b993572b95279336c9972492ee22",
+        "X20505_L0/space_time.npz": "04439b43db1b400198296f2097021ace2e41b31f5354d102631003bff313ac0c"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20505_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20505_L1/integrated.npz": "e4a3d39d8c462df79b25036e8588190d33afd75b95fe56b5d0cea8f8b3d356ee",
+        "X20505_L1/equal_capacity_mlp.npz": "60d66d9b653217732930ad75e0ff33b29a6cf4ac0ef122c99be763eb40c40c5c",
+        "X20505_L1/space_time.npz": "928c4a7a76084c9ae9394453e7e59785f6edcfca3db2730dedc27ba0498954b0"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20506_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20506_L0/integrated.npz": "b097a6122e35b1892b2047961d413c1e7741f8b906d588f8cf337fb45ce69a89",
+        "X20506_L0/equal_capacity_mlp.npz": "906423c9c97cc5bc31a0db7addf16d0cc8ce7954c4251dbe9dcf1932443307e7",
+        "X20506_L0/space_time.npz": "7df0780ebf5d53b78bc3d38835b218e72daaac07cd455f5e95b923696142ac86"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20506_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20506_L1/integrated.npz": "4fee1a9aad958635bbea4f980d19e5e57cc4f7bc1376eef914551b2167032290",
+        "X20506_L1/equal_capacity_mlp.npz": "3ec6d96bbce8bc713131e7d9ec11c3dd41c193e83b0843f90b125ae1eddf6fc4",
+        "X20506_L1/space_time.npz": "c111adbbcff7e123a123f6500d355f58e8ba93d1c00b21cfb91123fb00db402c"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20507_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20507_L0/integrated.npz": "f01a46e7ae900705b73b8e6cec0d92076ff3ec5fcf447001408531349042b541",
+        "X20507_L0/equal_capacity_mlp.npz": "255d7029bc8bbfb20553f8c5e9ce7e13a7992986e6032c8188d94807a1058f8f",
+        "X20507_L0/space_time.npz": "27242e0af0a5132dbc669d6eb0e3f62412bbd4400349b65f834f7775d56865c7"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20507_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20507_L1/integrated.npz": "5f9cb2985a1d8836f38dd2b0c3fcc83d77baf1ca4e71c4f9ff9a7cb8f34ad7be",
+        "X20507_L1/equal_capacity_mlp.npz": "f94516ab03e289693dd8bd0bb8492b2368a6d1fe9c0f7460056e95cd0fdf2e2f",
+        "X20507_L1/space_time.npz": "2dc13d85fe19772d69d0c6a454a488bbec0801892fb5ad7ba682643deb8cab35"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20508_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20508_L0/integrated.npz": "089781795a3a009b8152de142f36b3b70ef7117c83c4d00038587505f89afe46",
+        "X20508_L0/equal_capacity_mlp.npz": "37d1dd20a009dfbf040c03ab649286ba0028f127e8cdb52b5d64eb3f7bca271c",
+        "X20508_L0/space_time.npz": "4f303ca1d3e4c79ed71be0b8dc2f1730ed3605c94e9cdb125da6553a5b9c410f"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20508_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20508_L1/integrated.npz": "42fa59d11376b954b7f9ee4886c6a69b1dd8d74568a84ac20ecf14226855ab53",
+        "X20508_L1/equal_capacity_mlp.npz": "670855d6a513c0d2628e4d370ccd378d41cca86a3b1faf6f4f295b976db1165d",
+        "X20508_L1/space_time.npz": "b4276614df26defede250797516ac4b0be468eba062c29ea13b6c5576f2b6d1e"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20509_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20509_L0/integrated.npz": "711600f3fa14cbce67106cbe236614428c8eddfce7ced5eb3d5a6ffd9e8282ed",
+        "X20509_L0/equal_capacity_mlp.npz": "802d50cf9cc4235ab1d6022fe4ef88bbd9fdc43f25ee7e6d0b32d2e731438575",
+        "X20509_L0/space_time.npz": "79d9cba4c1912fffde4fefef7d83ec7c6b2561acc3a68cc4e923db3e377c81ca"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20509_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20509_L1/integrated.npz": "7f7afbd502570283f3ae9cbc1948cff8fd3a9711d83ed348d31f65c1b4ae5204",
+        "X20509_L1/equal_capacity_mlp.npz": "63a6f5987933de63adeaae7ddc54b5d248eb5d93bfa5aeae8e0d36219e6001f1",
+        "X20509_L1/space_time.npz": "d73f5ed002b7d67cca470d35ba2c822b33476ec8974b015866a152aa20675fc1"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20510_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20510_L0/integrated.npz": "785fa57ef197b4aa3bce8a178344e05e50158e57e94d44f31ef644422e5ede31",
+        "X20510_L0/equal_capacity_mlp.npz": "7ee42aa77aab302be93ab93a945be7c6af1f847c4ae8c4b47a0a0926ad2d97f5",
+        "X20510_L0/space_time.npz": "8e3a5ffeb13a12ada455475c349239206326f889bb82175010ebbaacaebec884"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20510_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20510_L1/integrated.npz": "6102312b998ebc57fb7f95c1b755516f36c3d4feb4f2e492c0289d6cdfc8d881",
+        "X20510_L1/equal_capacity_mlp.npz": "d31b2fb2edc20f56f02fbb1bb3698758443c0bc867894461ca7f00f35a1f470c",
+        "X20510_L1/space_time.npz": "a6457e507fd9e541fc60b3d4128062af9e4d655c0667236ef597538a9658362f"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20511_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20511_L0/integrated.npz": "02f3795ed8db6a846f0597667fe86ba6267cb143be31da199a27a6f90b7fb22b",
+        "X20511_L0/equal_capacity_mlp.npz": "194dd64cb3f061a03af3f8e002e8070e3b9c514f4d6033e8b368786e6150684f",
+        "X20511_L0/space_time.npz": "8f56d1e4623f61cc42d8e238de8d81681d1b2a015adfd4ce726105dcde4fe45b"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20511_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20511_L1/integrated.npz": "ae1818674a1380a6fa2d3afbbe56a9264ae2301ce487031271acb921f2109da9",
+        "X20511_L1/equal_capacity_mlp.npz": "243b15222ffefee7c727b3450d86f016b995d9d3f8000583cb340516da371631",
+        "X20511_L1/space_time.npz": "749cf650e2443e15c8df60bd3bbdf4a3a2f76f1d9bb2fbea1678a8191fea4d9d"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20512_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20512_L0/integrated.npz": "c2a29eb3f51040ddf1ca5d815dfc75fc618013ef756a83b26edc606c372c4efa",
+        "X20512_L0/equal_capacity_mlp.npz": "58d3bdd58f8797a53d93725ef6f33ba31809dc32433293168c17cecdc4df4f87",
+        "X20512_L0/space_time.npz": "2bb9ccfafe5eadd99ccf28e5f5179a449f9d50aea86c61ad68659549ae569e4e"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20512_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20512_L1/integrated.npz": "aa2a1783a96a30265a0a682fbc238b890e4af20d1b972e06c75984f199fcd184",
+        "X20512_L1/equal_capacity_mlp.npz": "8f0f6edbbf3db4689d6637b6abe2bf04b6d5f97a17cd39477f6adcb73f3d2811",
+        "X20512_L1/space_time.npz": "bc41936860b3697a6e65f377dd67ab3cae2949fbbbd1f800f66fbec3a8772a36"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20513_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20513_L0/integrated.npz": "295f0836132689935df6fc9b37f8511dcdf49e1038e6de202ae15234c9397544",
+        "X20513_L0/equal_capacity_mlp.npz": "99490176506fd3cf78f5aa98320b6584625e2f44b1530e1d1f688e42044e40f1",
+        "X20513_L0/space_time.npz": "c16cbf043192356dea29076809c140f4d8311f7368a05b61591b71994e1c1c1c"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20513_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20513_L1/integrated.npz": "807b75b459515113f01d4e2099652ac1dbc0ffd175c2ef26f04e43968aadc5c7",
+        "X20513_L1/equal_capacity_mlp.npz": "0d72703b7e9925854a33ce87f1a2cbc18050eaa7f37102fd98350dbfd53e653b",
+        "X20513_L1/space_time.npz": "38be76d20e22b33fc6b7569498314d494326580b1f61064ec317828b13411f88"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20514_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20514_L0/integrated.npz": "fd24f37c603a947f448ebe8171c4ce500ade08b75b0adb99a5c27a876221811c",
+        "X20514_L0/equal_capacity_mlp.npz": "90b3956037cee17396e3b640ccdadb4e6144736347116bc5a8f53ebd6276918d",
+        "X20514_L0/space_time.npz": "dda2e0b05834f855f36d5eac6fe6b97538d22321320f67e59026e337627926ce"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20514_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20514_L1/integrated.npz": "d53a7138cb5a6690c857cb5ced52cb4d3033c71de7dba343dc772bd9353eb3a1",
+        "X20514_L1/equal_capacity_mlp.npz": "c8e67cb5b49403912160cf74687e790a61fc5360a99e5d9fbe6e5ae39d0e3201",
+        "X20514_L1/space_time.npz": "4bca04f4dd2a25993d718c620829e997364982aa3df1867d2526c687947c589f"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20515_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20515_L0/integrated.npz": "e197e36703f4c1dc4b66dd2f737ddd52be675a30d7b4e190806cce3cbe4ef0c2",
+        "X20515_L0/equal_capacity_mlp.npz": "7d676bd5e41bb29dfafb2d0cfa91d8da1213070e6b0f44ca6d21da7dedadbe16",
+        "X20515_L0/space_time.npz": "3962f38e95b5afb5dddebe7224981b46a1f6b9bd32331cf1c616edd286de2b37"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20515_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20515_L1/integrated.npz": "9cd30c31cc5574fd83ebd6fc229f6862a0aec817542eb5021b97f5f95983287e",
+        "X20515_L1/equal_capacity_mlp.npz": "c15d634735c813a98234f7fa981bbd4b4f2c248a54e570e1b6cae3befe766b8d",
+        "X20515_L1/space_time.npz": "df9586880d007045fe3591763dcc03d97a128b52f46a2f153980ae05ed037f14"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20516_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20516_L0/integrated.npz": "544261a0698ebd16cb3b4c83c46e276745f6a1a90645f1b6751488222cd1e441",
+        "X20516_L0/equal_capacity_mlp.npz": "d17ecffa20b7d420c3353134ea8f336af1f3a4b926fa1aa7e98ba3fa518f1e3e",
+        "X20516_L0/space_time.npz": "423f6bbcc9df7f4665145c2fbdd10ba6891f10f8d95f6fd687cc76e0c2aa8de6"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20516_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20516_L1/integrated.npz": "55390bcf00b49b2e6d6c07486cebecfb2939a103ae20ed015a6e5cc1d2bfc87b",
+        "X20516_L1/equal_capacity_mlp.npz": "04355365625e0e22eda76a3520514bf5134ed2a1f869b9b3a82bb0386897e950",
+        "X20516_L1/space_time.npz": "8cfceb599f3456dafc8d710869f5d4e92ab17adf1ffedecb6928a81606f51369"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20517_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20517_L0/integrated.npz": "da908e5454fbb5f1edca23c00cf8a34ddeec975d0eed38e9568e9c3ad31af3ac",
+        "X20517_L0/equal_capacity_mlp.npz": "875a8935f001bb542725c5d2f9b2c0a33b977d6f94a2eadee86084231595b175",
+        "X20517_L0/space_time.npz": "5e60bd0063974bd54b67603f4ddd7acc2fe5bd26bae86e19d40391a6153a518c"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20517_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20517_L1/integrated.npz": "6ee468f00c6887d37cccbd94c6121ada09a9a1b434a178505bbc2c00554dd462",
+        "X20517_L1/equal_capacity_mlp.npz": "b23439daf13077f06654e6b999ba01832775392f012fc839ebdf190acdada40d",
+        "X20517_L1/space_time.npz": "3e9f2c166e780b492dd2fa14f9d6baa635b3d5705f63019e6b3d1265d4841dc0"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20518_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20518_L0/integrated.npz": "d2832472fa2b070d115a5bd91723bc9f6efbfff4b1480f6687f96e4bb09badf8",
+        "X20518_L0/equal_capacity_mlp.npz": "f290f5d6a5b038c5d20963168d3a3edb6df35d769f0575cd49302f4c537b2201",
+        "X20518_L0/space_time.npz": "efa89bc2155e47c1574b1de88069f206e336f405785ad7b38bc158dbb75bab94"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20518_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20518_L1/integrated.npz": "1aecc62907fcd32dc6d08dac63a18b7673fe2fd5bbb9b46e6743a47e9f6fedc7",
+        "X20518_L1/equal_capacity_mlp.npz": "08d64e557fde5c2f02dd92fa36e4571173b3d54671da5aa1606a3bb8f5e92bbd",
+        "X20518_L1/space_time.npz": "3efc9fde873767b301f760fc7cc07d182d89a6c7198a3de4d4ec3c9a190ebdf5"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20519_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20519_L0/integrated.npz": "c7f005ca6cd754247c4803c044ef0728952f40be2116d4c0bca1114e26019279",
+        "X20519_L0/equal_capacity_mlp.npz": "9ba3d7c2c259d6144a0ce016241c7c199061c3c4da02aa43e24bbe33273d697f",
+        "X20519_L0/space_time.npz": "21dc4044b5f2015e880ff068c5f0f243e29d6ed03f23197ecc9982f170542a5d"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20519_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20519_L1/integrated.npz": "8c2f76215879078a9804aa48ac767c64d64ae2d4ac28266aaa31dfc9dfa70c49",
+        "X20519_L1/equal_capacity_mlp.npz": "818a21d53e4b5b35cfa30f9b9e87a3341127d79317f689bbf7bc768bdcc0a19a",
+        "X20519_L1/space_time.npz": "d7596725aa2ca6df3df64268824bac7511999b9e504f5fad8f3ec3907bfe4908"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20520_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20520_L0/integrated.npz": "e859079e94476d15e7c1ace86e3373db3fe1939d90cb320f741a36f52d0975e4",
+        "X20520_L0/equal_capacity_mlp.npz": "b0f16a42fc481d021dddeeb4784798163973cef6d88e79caa1a3eb4b80b8c317",
+        "X20520_L0/space_time.npz": "b96e2827e0684a595092f013ed0bdc15b3c2dd880a3b5a4bb6b2ef58a22c2517"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20520_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20520_L1/integrated.npz": "5e27277e3f160b85b030437a01cc47e62c8eb061472376f333c38f8b9d2bec78",
+        "X20520_L1/equal_capacity_mlp.npz": "9cda873e15e6fbbe9aafca8c1434a40091c1d4b17b1d03acd9e020a42b8c4f7d",
+        "X20520_L1/space_time.npz": "f535b4a0c758b5149558081c0e2a3817b506da4e3e20c4987930b4e1139f3051"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20521_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20521_L0/integrated.npz": "53af327c81f1809548de47bb71d8791e6406358ab6fa246ad5fafdbdb6ec1818",
+        "X20521_L0/equal_capacity_mlp.npz": "89e8cd89a74e7359ae1d8d0d190af94f2b963961033ebc7262ca1623f36a6809",
+        "X20521_L0/space_time.npz": "436c10506a72c8326bccd23ca00e5c818dc9a0783996b1a5e3f72c1dd2ff3a12"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20521_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20521_L1/integrated.npz": "62e5218d4c16e7fb895ed44532e6ff3fb4ef0b36425325d3b1a2010314bad1ca",
+        "X20521_L1/equal_capacity_mlp.npz": "d00cb93b33fa2df1338713c7f060814a59263544e321cea8019105e9f98df27d",
+        "X20521_L1/space_time.npz": "768eb5d0b0cd8df270f2069a1da3beccca8dc49588ad6b896b5ee11f4f4709f8"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20522_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20522_L0/integrated.npz": "3b3e9d6c5d5c473af589526be881d7a8c622ac539bef850780381bce185b3a69",
+        "X20522_L0/equal_capacity_mlp.npz": "4c53d80ce594d5bf96eb4bf180ecaf6b090a55c3e608e8f3dc758117a2bc7ecf",
+        "X20522_L0/space_time.npz": "68188d5b046488bc58f4c737db67c9a25ce486a2e92fa5e570755a6552827aa4"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20522_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20522_L1/integrated.npz": "dff76807176846650ec104d82d9eb039afbdb499665312ed1523b443c43d4a71",
+        "X20522_L1/equal_capacity_mlp.npz": "71eccf3e2a716e458ebaf1dab1b5e36d8325425aa7a6de91c2c5078ee9c6bb9c",
+        "X20522_L1/space_time.npz": "41c35dd5641865063292355477e1bf2a1861d58934fd931f2e31e6ff64ed1b1d"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20523_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20523_L0/integrated.npz": "3f0c5c9e7e1ddfa1d2c6ac888be9154c2bae223663da53a927201d18d01e6283",
+        "X20523_L0/equal_capacity_mlp.npz": "c5d4ad410b49931727526538fad7e34fe4843ea0f9ab1234c1fad781bc4e63a0",
+        "X20523_L0/space_time.npz": "5103d19d0e8b462fe907cb2f2c32e660b836781498de036879802f8a37d12289"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20523_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20523_L1/integrated.npz": "13284bf63b8e49032b9b1a365e8731ead7e1aaf41bcc56c443eafe9834be4da5",
+        "X20523_L1/equal_capacity_mlp.npz": "4b7627118f6b2d0cda163cf29228aac47d3aed9db6276565e0a895c6e6e53b71",
+        "X20523_L1/space_time.npz": "19846833ee4e5bac3998cdfb11f1d2ea35a96e4f5f2cce400538d5f6de36ae09"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20524_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20524_L0/integrated.npz": "64fce0c5ae0d4c2058ee0a55bdd244da69ac72808dad6a0d6e835442a7a0747c",
+        "X20524_L0/equal_capacity_mlp.npz": "99bcaca928c8d19aa2ccb0213b188c48cb637bf2eeaa4b9125c1c7b0b7390695",
+        "X20524_L0/space_time.npz": "2646d069f6d6c95293c363b3bebef1a9558f3d53ac895eafcf87c3d41d94b97d"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20524_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20524_L1/integrated.npz": "02338ae33b1a7f01e6ed8a4a6df3fb5227eab73f6a34ea95a22a19ad64b9c5f3",
+        "X20524_L1/equal_capacity_mlp.npz": "1a65f5818c681413aeafa39cd3414497d8d5b92323127f48523fe60818a30ee5",
+        "X20524_L1/space_time.npz": "b194f12f2694f0e6e1a7079257f8ffad127c40a5bb02768ea8aeab60bed4d535"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20525_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20525_L0/integrated.npz": "dbfdd66268f412df028f7801e13b6554f66cff7e279092cbacad7147d10012e1",
+        "X20525_L0/equal_capacity_mlp.npz": "8abf89228b2494ae6fd5c744ca72530434f82dd8b4f4b84413f1a2b543ac7c6d",
+        "X20525_L0/space_time.npz": "f3f9100318c49f2a957d8daa5ebf4f2442d705293c12a1011df5c8506bcf737f"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20525_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20525_L1/integrated.npz": "a2f361804828feb40a4611d3613dc4dc37422bcbf8163efa71c0425952bf8199",
+        "X20525_L1/equal_capacity_mlp.npz": "9b5d27a845e0e2adcd8abe821cf3c853fccc455f67ac8bf09a6f0f1b305f67d4",
+        "X20525_L1/space_time.npz": "4b12424990a76bb0c1f049582debc3171b8ec29c1eab0c6b0d2364910fe9c60a"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20526_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20526_L0/integrated.npz": "b9a85fd11f50fadee2761c6cf953e733f50c43e526be2f785a67af808885c017",
+        "X20526_L0/equal_capacity_mlp.npz": "a399e5dc8367c63128dc016e8ede4a2358cd14440b73ffcc08c7507059cf7b4a",
+        "X20526_L0/space_time.npz": "402d3b52e49cb8d00afad65146e5618092025995f5c922c51c34bc7164032b69"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20526_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20526_L1/integrated.npz": "409c2ba399b40aff9a9d49ac34c28bbc505c6a3a02e9a8c7a72d461913ec3d54",
+        "X20526_L1/equal_capacity_mlp.npz": "3af4e8b2ab00c306c5775cad66b8026bcd370a2a68cbb1925c38ddeeffa9e575",
+        "X20526_L1/space_time.npz": "641b556bf994cf8c895060663ca8de47d97af2760910bf418c274550e03d53c1"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20527_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20527_L0/integrated.npz": "55e33984fcdf2619392bd5b221364b56611b8cec88c0557b927857285b68de03",
+        "X20527_L0/equal_capacity_mlp.npz": "bd8f2f4a13ab34ecd2673dcbcf1f0a87eb999299f813e2024cc85430efc1064f",
+        "X20527_L0/space_time.npz": "959e146587cf87fa1afddd38abb5a11ef4690c2f656f7bd03fc93d67402d777c"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20527_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20527_L1/integrated.npz": "3a2a8faf0f41a6391d6289406ce3a5ded5f2037d6084d18da728da97554ec79b",
+        "X20527_L1/equal_capacity_mlp.npz": "8f328752245dc9d850c156c33a04d2adbba80a8b45292ab2b233aba4f49c0f7b",
+        "X20527_L1/space_time.npz": "d2606b32d7f9d82fe5af8064788da30f904dcc19fe1d37e686c852e76c9a4ff3"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20528_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20528_L0/integrated.npz": "8ba9f382109edb0391a8405e046e8002737162385db8fa8e50b6cd0c827653af",
+        "X20528_L0/equal_capacity_mlp.npz": "27fa069132873a5ef37a9861e3168dd41e824e582cbb8170267afbc515830e3b",
+        "X20528_L0/space_time.npz": "030edd6d3990489cb6a570b8b0188b3598f210a64b9afe7fc741b4badb7cea45"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F000_L0",
+            "F014_L0",
+            "F028_L0",
+            "F042_L0",
+            "F089_L0",
+            "F090_L0",
+            "F093_L0",
+            "F094_L0",
+            "F097_L0",
+            "F098_L0",
+            "S01_L0"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20528_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20528_L1/integrated.npz": "82e33d8303454bf8486ffe5be925a070e98b1f325575b494a496bd4c686eec3d",
+        "X20528_L1/equal_capacity_mlp.npz": "104abbf9470c1fb8ce9c06ee51a4817cba0dfc687f3821d2ba3f513c2f52bbcd",
+        "X20528_L1/space_time.npz": "3aedcb8e48a8948635ae1209775d37ea06d54c9a9a0d5241d3450af36847b6e9"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F010_L1",
+            "F055_L1",
+            "F117_L1",
+            "F119_L1",
+            "F120_L1",
+            "F122_L1",
+            "F125_L1",
+            "F126_L1",
+            "F129_L1",
+            "F130_L1",
+            "F133_L1"
+          ],
+          "load_fraction_l2": 0.0,
+          "load_difference_rms_pct_rated": 0.0,
+          "load_difference_max_pct_rated": 0.0
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.4160829244273309,
+          "load_difference_rms_pct_rated": 2.4517921449874622,
+          "load_difference_max_pct_rated": 9.999999999999998
+        },
+        "exact_training_plans": 11
+      }
+    },
+    "X20529_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20529_L0/integrated.npz": "84159ac3b6f3fe52321119e2e22dad5805ed7c60bdf7b4c619d9166a26bbadad",
+        "X20529_L0/equal_capacity_mlp.npz": "1041e318a8804fd45b02442a61e7bc183a02343e76745892b36e2fa86d31e594",
+        "X20529_L0/space_time.npz": "ad311c25f69833f4971fb5757bf5cb55d075a7489866074524d62fa80cd77b92"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20529_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20529_L1/integrated.npz": "f58cb18b74c6dd8e63cb4b6c2ef6c7a9d70168dad702ef9758211164ec0788ef",
+        "X20529_L1/equal_capacity_mlp.npz": "c77054fa3b7ff761ae61aa9b097459ba9d8b969539aed7d9c7fbb507cb9e6fb9",
+        "X20529_L1/space_time.npz": "5353d600d69545b1388e83ce9afc5acca5bdfdc3a351bea00b9ebd7b7ad45411"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20530_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20530_L0/integrated.npz": "4f505d0a14eb6aea73e5337f09ecb6880770c3aa15cc6d9f32bc53133afeae24",
+        "X20530_L0/equal_capacity_mlp.npz": "7580f374f00e12e6a0b5b9617694581826f9cb2b9de806eac96840f6b363b2a8",
+        "X20530_L0/space_time.npz": "75a4e989564db4f778df75e373dd49874b1309fff304bbae5ded980b807bc638"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F104_L0",
+            "F114_L0"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20530_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20530_L1/integrated.npz": "bd1e1149d9cb220454dce528caf6738057a49ab87c27a44c627802d655031415",
+        "X20530_L1/equal_capacity_mlp.npz": "927b58d8fb30ecb961a9e4c5d2a418afcb5df7604d0f04e3080351e7e68286ff",
+        "X20530_L1/space_time.npz": "e23e590852f50e90ddb444877de1ea10d1d3d221ce58bae04fc6f01d7587a3ea"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.08321658488546618,
+          "load_difference_rms_pct_rated": 0.49035842899749243,
+          "load_difference_max_pct_rated": 2.0000000000000018
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20531_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20531_L0/integrated.npz": "a75f12d4783bf751ad3d7d7a1698885f5f58794f09dac242d6423bb7eba518cb",
+        "X20531_L0/equal_capacity_mlp.npz": "39d15d3b513554c978871b0bcd4659e93021f47bc84aeb031808cb96ba85b0b8",
+        "X20531_L0/space_time.npz": "89d8cfb92bb4acb53383628bd0b0543e2ddf9a4395cdd50e857429fea8f6aa16"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "N04_L0"
+          ],
+          "load_fraction_l2": 0.3456515586540875,
+          "load_difference_rms_pct_rated": 2.0367713421000415,
+          "load_difference_max_pct_rated": 11.250000000000004
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20531_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20531_L1/integrated.npz": "fd3df7bb1cb03d0292f59db20752d2923db12ef6d835b9771b04a1beae2a6439",
+        "X20531_L1/equal_capacity_mlp.npz": "7fa7a80cc43ca42ec7127a4316dbc9343d97e8f0b9bb54175979033deed05275",
+        "X20531_L1/space_time.npz": "27ef77fb9837c6c2ec1ce9a0ae5d3ab79fa09fcf8f44d4d5b6df29d71b0aef31"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F134_L1",
+            "F144_L1"
+          ],
+          "load_fraction_l2": 0.36588932752951414,
+          "load_difference_rms_pct_rated": 2.1560235388325433,
+          "load_difference_max_pct_rated": 11.624999999999996
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20532_L0": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20532_L0/integrated.npz": "633ae359019c7e85a829bc64e1e1abfb48709437eaaa85286f19a39836a3cd1b",
+        "X20532_L0/equal_capacity_mlp.npz": "35c486c7f20abbb3996d4afaa0ff694e97fa1b442739e933594c28ab8c548396",
+        "X20532_L0/space_time.npz": "6fdaddf566b39ab3cd7c095674b3f44f64b28bb46f11d3d83dc99f55eeb367d1"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F100_L0",
+            "F111_L0",
+            "N00_L0"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    },
+    "X20532_L1": {
+      "status": {
+        "integrated": "ok",
+        "equal_capacity_mlp": "ok",
+        "space_time": "ok"
+      },
+      "payloads": {
+        "X20532_L1/integrated.npz": "d66d71ae2afa702371bbc478ad8f12cec952ca078c7e9c358937549b8f50a827",
+        "X20532_L1/equal_capacity_mlp.npz": "e100d1a9db1b94bc942182ddd96966f13ac33bef2cd41a7f6727816e9d8d0d04",
+        "X20532_L1/space_time.npz": "7d2d4cb19d57b4746b9af83cf90314b1e19516cd8dae8a6d376ac9ba9cc8e293"
+      },
+      "plan_support": {
+        "nearest": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "nearest_positive": {
+          "training_cases": [
+            "F141_L1",
+            "F150_L1"
+          ],
+          "load_fraction_l2": 0.14225856740456794,
+          "load_difference_rms_pct_rated": 0.8382666474471129,
+          "load_difference_max_pct_rated": 5.437499999999995
+        },
+        "exact_training_plans": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "allow_nn_training": true,
+  "accepted_at_UTC": "2026-10-14T05:56:45.926464+00:00",
+  "dataset_sha256": "0d3ac34879f4cfa641d8d0c103b0f62d5deecc543be06fde766067415355a50a",
+  "physics_code_sha256": "305854e292eb5a72e2a05957d432b64a3a694017521d4f3dc2168d9cd119e937",
+  "numerical_checks_sha256": "6bc002c77d8288edcd485aea2fc694dbbf7741bbf51388362ab60bd6bed183b1",
+  "baseline_sha256": "5ed9d115eeed609d3690ecd56673b49f9e3cbb62ccdb4c9ee349a56c19415d36",
+  "protocol_sha256": "561198382055509e118e38ce95a90e3927f63dbb561df6f8b66eed9b467d7933",
+  "numerical_checks_passed": 32,
+  "physical_baseline_cases": 20,
+  "baseline_optimizer_successes": 20,
+  "allowed_scope": "Small same-model synthetic twin pilot; permission is limited to this frozen dataset. Not full production/industrial validation.",
+  "evidence_order": "source/physics checks -> traced20histories -> numerical/structure validation -> all20physicalbaselines -> NNtraining",
+  "coverage": {
+    "training_absorption_range": [
+      0.0,
+      0.0
+    ],
+    "test_absorption_range": [
+      0.0,
+      0.007773469342075474
+    ],
+    "known_absorption_physical_normalization_scale": 0.012,
+    "warning": "Test includes a past-control channel not excited in training. Scale by declared physical range, never divide by machine epsilon; no robust control extrapolation claim."
+  },
+  "remaining_physics_gaps": [
+    "Matched source dynamic figure reproduction",
+    "Independent feedback model or experimental/operating reference",
+    "Calibrated material/control/background/noise parameters"
+  ],
+  "remaining_method_gaps": [
+    "More independent histories and milder/controlled operating regimes",
+    "Background-error families outside the shared cosine space",
+    "Posterior coverage and optimized/warm-start physics comparator"
+  ]
+}

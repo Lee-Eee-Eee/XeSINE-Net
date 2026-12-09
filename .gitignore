@@ -1,0 +1,10 @@
+.downloads/
+.venv/
+__pycache__/
+*.pyc
+*.part
+replay_output/
+retrained/
+/research/validation205/*.npz
+/research/validation205/*.zip
+/research/publication196/cache196/*.npz

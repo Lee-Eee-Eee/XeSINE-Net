@@ -1,0 +1,35 @@
+{
+  "cohorts": [
+    "171",
+    "184"
+  ],
+  "views": [
+    "nominal_window",
+    "synthetic_distortion",
+    "upper_band_outage"
+  ],
+  "horizon_h": [
+    0,
+    72
+  ],
+  "late_window_h": [
+    28,
+    72
+  ],
+  "power_leads_after_return_h": [
+    24,
+    48
+  ],
+  "treatment": "Stage-199 XeSINE-Corr observer, stage-164 frozen fixed-gate CfC, H4 rated-snapshot power readout.",
+  "comparator": "The frozen rank-20 stage-183 space-time LS control. Keep original basis, per-block scaling and ridge penalty. Remove absent flux rows before solving. No retuning. Report native ST power as the primary comparator.",
+  "power_controls": "Read identical ST endpoint stocks through H4. Also pass ST issue inventory through the same fixed-gate kinetics and H4. These are module substitutions, not alternative fitted ST models.",
+  "controls": [
+    "Same frozen rate head for XeSINE-Corr/Huber/Student-t",
+    "Same start for affine, equal-capacity MLP, and fixed-gate head",
+    "Truth at issue and truth at power endpoints"
+  ],
+  "comparisons": "Same observed flux, same mask, same load and boron record, same known future plan and output time grid. Original interpolation is hourly; evaluating on the native score grid remains an interpolation.",
+  "event_matching": "Use frozen 171/184 turning points and return times. Match on identical reference event triples for conditional timing/decay and report misses and false alarms on all trajectories.",
+  "statistic": "Average paired differences by parent history, with resampling at parent level within cohort. Marginal medians are grouped separately. Do not pool scans, cohorts, or detector draws. Report uncovered metrics and numerical failures.",
+  "scope": "Retrospective, eligible long windows from both frozen archives. The two tasks are comparison and attribution. No refitting on these results."
+}

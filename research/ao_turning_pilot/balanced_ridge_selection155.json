@@ -1,0 +1,135 @@
+{
+  "protocol": "Freeze each fold using only the 16 selection windows (8 pairs). Same registered noisy observations, native endpoint scoring and eligibility rule as GRU.",
+  "folds": {
+    "L0": {
+      "selected_alpha": 0.25,
+      "selection_ids": [
+        "F012_L1",
+        "F036_L1",
+        "F012_L2",
+        "F036_L2",
+        "F013_L1",
+        "F037_L1",
+        "F013_L2",
+        "F037_L2",
+        "F048_L1",
+        "F062_L1",
+        "F048_L2",
+        "F062_L2",
+        "F049_L1",
+        "F063_L1",
+        "F049_L2",
+        "F063_L2"
+      ],
+      "scores": {
+        "0.0": {
+          "abs_xe12_pct": 0.14101770853708662,
+          "common_pct": 3.2299126401729583,
+          "contrast_pct": 21.944463251669337,
+          "hourly_abs_mean_pct_diagnostic": 0.10066650231417079
+        },
+        "0.25": {
+          "abs_xe12_pct": 0.13693411636174724,
+          "common_pct": 3.1485908350762335,
+          "contrast_pct": 19.2136671481362,
+          "hourly_abs_mean_pct_diagnostic": 0.10746554403790463
+        },
+        "0.5": {
+          "abs_xe12_pct": 0.13882111865042565,
+          "common_pct": 3.180554438159385,
+          "contrast_pct": 19.62471943286363,
+          "hourly_abs_mean_pct_diagnostic": 0.11876986681564868
+        },
+        "0.75": {
+          "abs_xe12_pct": 0.14413317465177167,
+          "common_pct": 3.285599804662505,
+          "contrast_pct": 20.129795350438474,
+          "hourly_abs_mean_pct_diagnostic": 0.1292254841900109
+        },
+        "1.0": {
+          "abs_xe12_pct": 0.15818962977104184,
+          "common_pct": 3.8273657439746387,
+          "contrast_pct": 20.749356400825025,
+          "hourly_abs_mean_pct_diagnostic": 0.14140314333420673
+        }
+      },
+      "feasible": {
+        "0.0": true,
+        "0.25": true,
+        "0.5": true,
+        "0.75": false,
+        "1.0": false
+      }
+    },
+    "L1": {
+      "selected_alpha": 0.0,
+      "selection_ids": [
+        "F012_L0",
+        "F036_L0",
+        "F012_L2",
+        "F036_L2",
+        "F013_L0",
+        "F037_L0",
+        "F013_L2",
+        "F037_L2",
+        "F048_L0",
+        "F062_L0",
+        "F048_L2",
+        "F062_L2",
+        "F049_L0",
+        "F063_L0",
+        "F049_L2",
+        "F063_L2"
+      ],
+      "scores": {
+        "0.0": {
+          "abs_xe12_pct": 0.15510087939139292,
+          "common_pct": 2.5340067033401716,
+          "contrast_pct": 19.036792616746258,
+          "hourly_abs_mean_pct_diagnostic": 0.10339988274671426
+        },
+        "0.25": {
+          "abs_xe12_pct": 0.16013889498452,
+          "common_pct": 2.5170143438587007,
+          "contrast_pct": 15.12898629764607,
+          "hourly_abs_mean_pct_diagnostic": 0.10449478712125089
+        },
+        "0.5": {
+          "abs_xe12_pct": 0.16502393381165636,
+          "common_pct": 2.6118582991489867,
+          "contrast_pct": 14.44253058886176,
+          "hourly_abs_mean_pct_diagnostic": 0.10888102481273128
+        },
+        "0.75": {
+          "abs_xe12_pct": 0.17183087035060512,
+          "common_pct": 2.829500336446796,
+          "contrast_pct": 14.101513288124956,
+          "hourly_abs_mean_pct_diagnostic": 0.11533757488618605
+        },
+        "1.0": {
+          "abs_xe12_pct": 0.1865204297046199,
+          "common_pct": 3.6502830825707293,
+          "contrast_pct": 13.95363355943923,
+          "hourly_abs_mean_pct_diagnostic": 0.12849011482894018
+        }
+      },
+      "feasible": {
+        "0.0": true,
+        "0.25": false,
+        "0.5": false,
+        "0.75": false,
+        "1.0": false
+      }
+    }
+  },
+  "source_sha256": {
+    "balanced_ridge155.py": "643987d2eb2e596baf1a423d93827af2031ecfadb12707b448c371235313901e",
+    "balanced_ridge_fit155.json": "faa55acc4eb4f3e2cf10b8e981da141319775552fbd76dc26e4f0677cbb7735d",
+    "balanced_ridge155.npz": "a17f860964e946fc3141d62d54ba7686a770dcb73fbacf67fdce995e7c2dcaad",
+    "select_balanced155.py": "955962879bd9980b7e4900004d9330143f0a4d390bd49af5d5fa6330449e5532",
+    "selection_rule155.json": "33f7be83228d214ba9349cc7cb878958b302d3fd68a9f0959fca6886214f3f5b",
+    "training_pairs154.json": "31ed7c3a9242dfefbe30bd164468e1a025533dc9816eef7c763c3a999ff2e76c",
+    "training_pair_fields154.npz": "85bcaac0d92b21ba52fa321bc9a008f3d1a427e76e7e1c953530bed47938ba81"
+  },
+  "optional_hourly_diagnostic_sha256": "c0e37ba7a48fe5bbf982c41c030fe9a90cebd883be163a9a2356cc793c3362b2"
+}

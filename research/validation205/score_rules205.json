@@ -1,0 +1,16 @@
+{
+  "model_protocol_sha256": "f87017d94828a3d75fe3f94cc8e20c1332cc6111761eca63f707dfae95ffdec5",
+  "split_sha256": "fc36f3232edb15357f8292d74cd3a42914568c800cae3cbb0a18e5934ce1b481",
+  "score_sha256": "c9fa3fa7e223169a46a102f564940a389688cf65faf2c2eb8bb8e052db934788",
+  "event_code_sha256": "4875361885e6375fa9d5c8b72322e46af1226bf1c127f9f89949055b83dd31d8",
+  "prominence_pp": 0.02,
+  "each_leg_pp": 0.02,
+  "minimum_leg_h": 1.0,
+  "pairing_hours": [
+    6,
+    12
+  ],
+  "min_groups_continuous": 12,
+  "draws": 10000,
+  "seed": 20507
+}

@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "publication194/power_readout194.py": "ada10b1b630f561608f2119dcf63e515144a284bfec218d5f4f2814e987015d6",
+    "publication194/power_readout194.json": "137e715dde0687901d45cefb04f2ace2d6113c7d197eafd9b427817a5371e11c",
+    "modular164/weights164.pt": "9342902838f3262f54042abe05b46ab4a9840362efab78398bd1aa10eedffa3e",
+    "xenon_split161/xenon_split161.json": "d258bedb6bcf6d7e757a777b883954711c666d6ad64e2f0f33e487d26cb23e28",
+    "xenon_split162/xenon_split162.json": "132439181997025668633b54726c3aa74e01f39c4cd806e820eb90bf9d6552c6"
+  },
+  "parity": {
+    "0": {
+      "alpha": 0.001,
+      "maximum_q24_parity_error": 6.195932655828074e-12,
+      "validation": {
+        "F064_L0": 4.274891759450755,
+        "F068_L0": 0.9325542534276082,
+        "F152_L0": 0.22057472227260408,
+        "F154_L0": 0.7496992989732988,
+        "F157_L0": 35.49046484969412,
+        "F159_L0": 0.3183421455060154
+      }
+    },
+    "1": {
+      "alpha": 1e-06,
+      "maximum_q24_parity_error": 2.1946888750790094e-12,
+      "validation": {
+        "F066_L1": 0.2622914961863836,
+        "F071_L1": 0.4549148697564164,
+        "F160_L1": 3.0748201272951756,
+        "F162_L1": 3.924447606058941,
+        "F165_L1": 0.23400217662218112,
+        "F167_L1": 0.7589153394791536
+      }
+    }
+  },
+  "fit_count": 44,
+  "parity_count": 12,
+  "fingerprint": "1073b7f6ede5c712e2a70204fef739e45b72cc8f5b7d45904b1d9f38cf20b09c",
+  "npz_sha256": "76f9f94ff76480de933460c14840db9adc5831135a85e06f50b86ed3d6a64efb",
+  "npz": "frozen_h4_194.npz"
+}

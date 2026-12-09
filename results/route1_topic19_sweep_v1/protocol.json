@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-10-15T05:18:28.953245+00:00",
+  "power_values": [
+    1.2,
+    1.5,
+    1.8
+  ],
+  "pulse_amplitudes": [
+    0.001,
+    0.003,
+    0.006
+  ],
+  "controls": {
+    "r0": 0.006,
+    "bounds": [
+      0.0,
+      0.016
+    ],
+    "kp": 0.03,
+    "ki_per_h": 0.0005,
+    "enabled_from_h": 10.0,
+    "sample_h": 0.5,
+    "linear_ramp_h": 0.5
+  },
+  "pulse": {
+    "knots": [
+      0.0,
+      2.0,
+      3.0,
+      6.0,
+      7.0,
+      120.0
+    ],
+    "relative_amplitudes": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "stop_h": 120.0,
+  "step_h": 0.1,
+  "output_step_h": 0.5,
+  "step_recheck": {
+    "conditions": [
+      "p0_a0",
+      "p2_a2"
+    ],
+    "modes": [
+      "open",
+      "pi"
+    ],
+    "step_h": 0.05,
+    "AO_tolerance_pp": 0.01,
+    "state_relative_L2_tolerance": 0.0001
+  },
+  "peak_rule": {
+    "prominence_AO_fraction": 1e-05,
+    "distance_h": 10,
+    "require_after_h": 10.0,
+    "minimum_log_fit_peak_count": 3
+  },
+  "no_tuning": true,
+  "parameters": {
+    "n": 79,
+    "height_cm": 400.0,
+    "m_sq_cm2": 64.0,
+    "alpha": 0.0452,
+    "a": 0.725,
+    "lambda_i_s": 2.92e-05,
+    "beta": 0.0033333333333333335,
+    "epsilon": 0.015625
+  },
+  "protected_hashes": {
+    "code\\xenon_axial_feedback.py": "305854e292eb5a72e2a05957d432b64a3a694017521d4f3dc2168d9cd119e937",
+    "results\\route1_execution_v1\\dataset.npz": "0d3ac34879f4cfa641d8d0c103b0f62d5deecc543be06fde766067415355a50a",
+    "results\\route1_execution_v1\\quality_gate.json": "dc2b47aa23b5adf509749bf4eaebecfcab9849faf8470d7650495cf6c8e387d2",
+    "results\\route1_execution_v1\\final_artifact_manifest.json": "705aee280d4c07cf2940680de94fb116316f6e7688d6cd8f64cf29974b32d5d1"
+  },
+  "script_sha256": "30e8df5428407004d28ae65c4c705eea52268e1b82f71d8847840374404dd8d9",
+  "scope": "Effective model sensitivity range, not real plant rated-power envelope; deterministic noiseless control measurements"
+}

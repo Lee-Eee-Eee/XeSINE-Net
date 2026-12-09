@@ -1,0 +1,32 @@
+{
+  "coefficients205.npz": {
+    "group": "inference",
+    "path": "research/validation205/coefficients205.npz",
+    "bytes": 187015420,
+    "sha256": "417e10d445573d15397027fd01bf7c246e211dec83e8410978fea3d31eeb705f"
+  },
+  "observations205.zip": {
+    "group": "inference",
+    "path": "research/validation205/observations205.zip",
+    "bytes": 29998965,
+    "sha256": "46c2ea8fed3053587dda1f02f2889419435ae756ad8086028e7e2bcb84de4744"
+  },
+  "references205.zip": {
+    "group": "evaluation",
+    "path": "research/validation205/references205.zip",
+    "bytes": 953613207,
+    "sha256": "99036192aed36a6cb07b7cc7d8d39c0f36d865ab86ec92ab85de0442aff9958f"
+  },
+  "predictions205.zip": {
+    "group": "evaluation",
+    "path": "research/validation205/predictions205.zip",
+    "bytes": 360129868,
+    "sha256": "6152066de40526f7327db3e9896bd9fd6b349785d270a3d3d1a036403cc172b4"
+  },
+  "observer-training.zip": {
+    "group": "training",
+    "path": null,
+    "bytes": 100118860,
+    "sha256": "1506b6bfb527ebca780a9663744cdf4cf46dfbb5a76c5a2f7fd3a9034111209b"
+  }
+}
