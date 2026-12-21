@@ -47,4 +47,4 @@ python train_observer.py --seed 18801
 
 ## 许可
 
-原创代码和训练权重按 [MIT](LICENSE) 发布，原创模拟数据按 [CC BY 4.0](DATA_LICENSE.md) 发布。CfC 上游源码保留 [Apache-2.0](research/rep900_factorial113/vendor/NCPS_LICENSE) 授权。[引用信息](CITATION.cff)
+原创代码和训练权重按 [MITNC-1.0](LICENSE) 发布，原创模拟数据按 [CC BY 4.0](DATA_LICENSE.md) 发布。CfC 上游源码保留 [Apache-2.0](research/rep900_factorial113/vendor/NCPS_LICENSE) 授权。[引用信息](CITATION.cff)

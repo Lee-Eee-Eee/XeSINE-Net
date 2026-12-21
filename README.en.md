@@ -18,4 +18,4 @@ python replay.py --case X20509_L0
 
 Use `python fetch_assets.py evaluation` to obtain the full reference and prediction archives and add `--verify` to compare output arrays against the archive. Use `python fetch_assets.py training` followed by `python train_observer.py --seed 18801` to refit the attention observer. The separate [one-dimensional model](docs/axial.md) and its archived data are included in Git.
 
-Original code and trained weights use [MIT](LICENSE), and original simulation data use [CC BY 4.0](DATA_LICENSE.md). The vendored CfC cell retains its [Apache-2.0 license](research/rep900_factorial113/vendor/NCPS_LICENSE).
+Original code and trained weights use [MITNC-1.0](LICENSE), and original simulation data use [CC BY 4.0](DATA_LICENSE.md). The vendored CfC cell retains its [Apache-2.0 license](research/rep900_factorial113/vendor/NCPS_LICENSE).
